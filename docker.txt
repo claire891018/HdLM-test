@@ -1,0 +1,19 @@
+sudo docker rm -f hdlm_run
+
+docker build -t codcies \
+  --build-arg HF_TOKEN={HF_TOKEN} .
+
+sudo docker run -it --gpus all --ipc=host \
+  -v /home/nckusoc/Harry-huang/HdLM:/workspace/HdLM \
+  -v /home/nckusoc/Harry-huang/HdLM/exp:/exp \
+  --name hdlm_run \
+  hdlm_blackwell bash
+
+  
+
+
+docker run -it --gpus all --ipc=host \
+  -v $(pwd):/workspace/HdLM \
+  -v $(pwd)/exp:/exp \
+  --name hdlm_run \
+  codcies bash
