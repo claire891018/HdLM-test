@@ -18,11 +18,19 @@ python infra/Codices/multicard_d6_infer.py \
   --max_new_tokens 32 \
   --num_beams 1 \
   --num_gpus 1
+---
+python infra/Codices/multicard_d6_infer.py \
+  --model_path /project/soc-20260112144638/exp/hdlm_codices_depth6_12288 \
+  --data_path /home/jovyan/HdLM-test/data/Depth6/Codices_clean/alpaca_datasets/codices_test_depth6_multilabel_codes.json \
+  --thought_layer_indices 2,5,8,11,14 \
+  --max_new_tokens 32 \
+  --num_beams 1 \
+  --num_gpus 2
 """
 # -------------------------------------------------
 # Path
 # -------------------------------------------------
-sys.path.insert(0, "/workspace/HdLM/utils/LLaMA-Factory/src")
+sys.path.insert(0, "/home/jovyan/HdLM-test/utils/LLaMA-Factory/src")
 
 from llamafactory.model.hdlm_utils.hdlm_depth6 import Depth6_HdLMModel
 from transformers import AutoTokenizer

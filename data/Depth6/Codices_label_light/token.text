@@ -1,0 +1,8 @@
+===== Token Statistics =====
+Samples               : 5638
+Min tokens            : 466
+Max tokens            : 8128
+Mean tokens           : 2202.52
+Median tokens         : 2132.00
+P95 tokens            : 3573
+P99 tokens            : 4474

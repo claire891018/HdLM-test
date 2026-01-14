@@ -1,6 +1,6 @@
 {
     "CODICES-HTC": {
-        "file_name": "/workspace/HdLM/data/Depth3/Codices/alpaca_datasets/codices_train_depth3_multilabel_codes.json",
+        "file_name": "HdLM-test/data/Depth6/Codices_clean/alpaca_datasets/codices_train_depth6_multilabel_codes.json",
         "formatting": "alpaca",
         "add_double_thought": true,
         "has_double_task": true,
@@ -14,8 +14,29 @@
             "response": "assistant"
         }
     },
-    "CODICES-d6-HTC": {
-        "file_name": "/workspace/HdLM/data/Depth6/Codices_clean/alpaca_datasets/codices_train_depth6_multilabel_codes.json",
+    "CODICES-d6-HTC-light": {
+        "file_name": "/home/jovyan/HdLM-test/data/Depth6/Codices_label_light/alpaca_datasets/codices_train_depth6_multilabel_codes.json",
+        "formatting": "alpaca",
+        "add_5_thought": true,
+        "has_5_task": true,
+        "columns": {
+            "prompt": "system",
+            "query": "input",
+            "thought_1": "think_1",
+            "subtask_1": "subtask_1",
+            "thought_2": "think_2",
+            "subtask_2": "subtask_2",
+            "thought_3": "think_3",
+            "subtask_3": "subtask_3",
+            "thought_4": "think_4",
+            "subtask_4": "subtask_4",
+            "thought_5": "think_5",
+            "subtask_5": "subtask_5",
+            "response": "assistant"
+        }
+    },
+    "CODICES-d6-HTC-ORI": {
+        "file_name": "/home/jovyan/HdLM-test/data/Depth6/Codices_clean/alpaca_datasets/codices_train_depth6_multilabel_codes.json",
         "formatting": "alpaca",
         "add_5_thought": true,
         "has_5_task": true,
