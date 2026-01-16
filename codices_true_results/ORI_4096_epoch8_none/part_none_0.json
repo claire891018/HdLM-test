@@ -1,0 +1,5217 @@
+[
+  {
+    "pred_text": "Code; {:.............................",
+    "pred_codes": [],
+    "gt_codes": [
+      "1.3.5.5",
+      "3.4",
+      "4.6.2",
+      "5.3.39.3"
+    ],
+    "prompt_tokens": 734,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n\n## Step 1:  Determine the hierarchy of the provided labels\nThe hierarchy of the labels is not explicitly provided, but we can infer it from",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "1.6.7",
+      "5.1.1.4.3",
+      "5.2",
+      "5.3.13"
+    ],
+    "prompt_tokens": 379,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this_  is_3_2: { {1, { {2, { {3, { {4, { {3, { {",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "3.12",
+      "3.9",
+      "5.1.4.2",
+      "5.4.5"
+    ],
+    "prompt_tokens": 644,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n3\n;}{,}\n\n## Step 1:  Analyze the problem to determine the category of the given legal case summary.\nThe problem requires",
+    "pred_codes": [
+      "1",
+      "3"
+    ],
+    "gt_codes": [
+      "5.3.13.2",
+      "5.3.13.3",
+      "5.3.39.3",
+      "5.4.6"
+    ],
+    "prompt_tokens": 1165,
+    "mode": "none"
+  },
+  {
+    "pred_text": "### Text;\n\n## 1. 3, 5, 5, 5, 5, 6; 5,; 5",
+    "pred_codes": [
+      "1",
+      "3",
+      "5",
+      "6"
+    ],
+    "gt_codes": [
+      "5.3.21",
+      "5.3.32"
+    ],
+    "prompt_tokens": 4017,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n### Step 1: 1\n,4\n,5\n,5\n,5\n,5\n,5\n,5\n,",
+    "pred_codes": [
+      "1",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "5.1.2",
+      "5.1.3",
+      "5.5.1"
+    ],
+    "prompt_tokens": 795,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n### Step 1: 4,\n\n### Step 2: 4, 4\n### Step 3: 5\n### Step",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "1.3.5.15",
+      "2.2.2.1",
+      "3.10",
+      "3.13"
+    ],
+    "prompt_tokens": 995,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <th id=\"1-1\"> a</th> : <th id=\"1-1-1 id=\"1-1-3,html",
+    "pred_codes": [
+      "1",
+      "3"
+    ],
+    "gt_codes": [
+      "2.1.1.4.4",
+      "5.3.21",
+      "5.3.32",
+      "5.4.12"
+    ],
+    "prompt_tokens": 1190,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _code_ ({} : {2, : # ; { ;; , : { ;; :",
+    "pred_codes": [
+      "2"
+    ],
+    "gt_codes": [
+      "5.3.13.1.3",
+      "5.3.13.3",
+      "5.3.13.6",
+      "5.3.13.7"
+    ],
+    "prompt_tokens": 1763,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n### Step 1:  # Step 3, { { { # < 3\nthis\n, 3\n, 3,",
+    "pred_codes": [
+      "1",
+      "3"
+    ],
+    "gt_codes": [
+      "5.1.1.4.3",
+      "5.1.4",
+      "5.3.2",
+      "5.3.4"
+    ],
+    "prompt_tokens": 767,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this )1,\n\n  1)1)  3)  3)  5, 4  [ ]  3",
+    "pred_codes": [
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "5.1.1.3",
+      "5.2.2.4",
+      "5.3.13.3",
+      "5.3.9"
+    ],
+    "prompt_tokens": 1070,
+    "mode": "none"
+  },
+  {
+    "pred_text": "### Texte:\nThe decision declared unconstitutional the rule (emanating from parliament and dealt with by preliminary review) giving the criminal police, in the fight against",
+    "pred_codes": [],
+    "gt_codes": [
+      "3.16",
+      "3.9",
+      "4.7.4.3",
+      "5.1.4",
+      "5.3.31",
+      "5.3.32"
+    ],
+    "prompt_tokens": 223,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _code_:{#}\n(1,3, _){,}\n. 3\n. 3, _ { _ ;#}\n.",
+    "pred_codes": [
+      "1",
+      "3"
+    ],
+    "gt_codes": [
+      "4.7.1.1",
+      "5.3.1",
+      "5.3.13.22",
+      "5.3.13.3",
+      "5.3.31"
+    ],
+    "prompt_tokens": 1412,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Set_ of labels is:\n\n; { {1, {1, 1, 1, 3, 3, 3,",
+    "pred_codes": [
+      "1",
+      "3"
+    ],
+    "gt_codes": [
+      "3.11",
+      "3.4",
+      "3.9",
+      "4.7.4.6",
+      "5.3.13.14"
+    ],
+    "prompt_tokens": 866,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,.,\n\n,={,,\n,={,,\n,={,,\n,={,,\n,,\n,,\n,,\n,,\n,,\n,",
+    "pred_codes": [],
+    "gt_codes": [
+      "1.1.4",
+      "1.4.4",
+      "4.5.10"
+    ],
+    "prompt_tokens": 1348,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this_1. – { ^{2} 1 2 3 [ # ]={ ^{2} 3, { ^{4}",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "1.2.4",
+      "1.3.5.6",
+      "1.6.7",
+      "2.2.1.3",
+      "2.2.2.1",
+      "4.4.3"
+    ],
+    "prompt_tokens": 618,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this is not a request. 1,  2,  # { \n\n; \n\n; \n\n; \n\n4\n4\n5\n5",
+    "pred_codes": [
+      "1",
+      "2",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "5.1.1.4.1",
+      "5.1.3",
+      "5.3.32",
+      "5.3.33"
+    ],
+    "prompt_tokens": 1029,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Set_:\n  ; ; ; ; ; ; ; ; ; ; ; ; ;",
+    "pred_codes": [],
+    "gt_codes": [
+      "3.3.3",
+      "4.5.10",
+      "5.3.29",
+      "5.3.41"
+    ],
+    "prompt_tokens": 854,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,.,, 3 3\n,.,., 5\n,.,., 5,., 5,., 5,.,",
+    "pred_codes": [
+      "3",
+      "5"
+    ],
+    "gt_codes": [
+      "4.7.2",
+      "4.7.4.1",
+      "5.3.13.3"
+    ],
+    "prompt_tokens": 612,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this )1,\n,1, 1;);2, 1;] = 2, [4ama, 4,] =",
+    "pred_codes": [
+      "1",
+      "2",
+      "4"
+    ],
+    "gt_codes": [
+      "1.3.5.8",
+      "4.8.7.3"
+    ],
+    "prompt_tokens": 1145,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this )1, {4, { { { { { { { {  {  {",
+    "pred_codes": [
+      "1",
+      "4"
+    ],
+    "gt_codes": [
+      "5.3.13.13"
+    ],
+    "prompt_tokens": 1109,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this is not a problem, but a code.\n\nThe code is the Hierarchy of Classification.\n\n{0, 0, 0, {3, {",
+    "pred_codes": [
+      "0",
+      "3"
+    ],
+    "gt_codes": [
+      "1.3.4.4",
+      "1.3.5.7",
+      "4.8.3",
+      "4.8.4.1"
+    ],
+    "prompt_tokens": 255,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n({\\displaystyle \\mathop{1\\wedge 1\\wedge 1\\wedge 1\\wedge 1\\",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "5.3.21"
+    ],
+    "prompt_tokens": 1061,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this )1,\n,1, 1\n,1, 4\n,1, 5\n,4, 5\n,4,",
+    "pred_codes": [
+      "1",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "1.4.14.1",
+      "1.4.14.3",
+      "5.2.1.1",
+      "5.3.13.1.2",
+      "5.3.13.3"
+    ],
+    "prompt_tokens": 1116,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _code_ (a)\n this _code_ ( { { { { { { { { { { { { { { { { { { { {",
+    "pred_codes": [],
+    "gt_codes": [
+      "1.6.2",
+      "2.1.1.4",
+      "2.2.1.3",
+      "2.2.2",
+      "4.6.3.2",
+      "5.2.2.4",
+      "5.4.4"
+    ],
+    "prompt_tokens": 1137,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this is not a request. \n\n## Step 1:  Determine the hierarchy of the provided legal case summary.\nThe hierarchy of the provided legal case summary is",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "2.1.1.4.4",
+      "3.19",
+      "5.3.13.3"
+    ],
+    "prompt_tokens": 1238,
+    "mode": "none"
+  },
+  {
+    "pred_text": "Code,{,},{:}{.yet, ;{.yet, : Code.1,..-}  { {.Y:1, #8",
+    "pred_codes": [
+      "1",
+      "8"
+    ],
+    "gt_codes": [
+      "4.11.2",
+      "4.8.8.2.1"
+    ],
+    "prompt_tokens": 518,
+    "mode": "none"
+  },
+  {
+    "pred_text": "This is the first statement:\n\n  3\n\n  3,; 4\n\n  3,\n\n  3, ;",
+    "pred_codes": [
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "1.3.5.5.1",
+      "3.14",
+      "5.1.1.4.1",
+      "5.3.13.17",
+      "5.3.13.3.2"
+    ],
+    "prompt_tokens": 571,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\nLabel list\n;)\n\n## Step 1:  Determine the hierarchy of the given labels\nThe hierarchy of the labels is not explicitly provided, so",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "5.1.4",
+      "5.3.39.1",
+      "5.3.39.3"
+    ],
+    "prompt_tokens": 477,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,.,\n\n, 3 4, 4, 4, 5, 5, 5,] = {&{1",
+    "pred_codes": [
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "1.4.10"
+    ],
+    "prompt_tokens": 811,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <div style=\"font-size: 10px; font-style: italic; color: #ff0000; border: 1px solid #cc",
+    "pred_codes": [],
+    "gt_codes": [
+      "5.1.1.3.1",
+      "5.3.1",
+      "5.3.11",
+      "5.3.13.2",
+      "5.4.18"
+    ],
+    "prompt_tokens": 1089,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,.,, 1 2 4 4 5 5 5 5 5 5 5 5 5",
+    "pred_codes": [
+      "1",
+      "2",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "2.1.1.3",
+      "3.16"
+    ],
+    "prompt_tokens": 487,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n..\n\n## 1, h\n; 3, 3, h\n; 3, 3]  # () [14",
+    "pred_codes": [
+      "1",
+      "14",
+      "3"
+    ],
+    "gt_codes": [
+      "1.4.9.2"
+    ],
+    "prompt_tokens": 885,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Set_:\n  ; \n\n  ) { 3 [ 4 ; 3 * 5 ; 2",
+    "pred_codes": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "3.4",
+      "4.4.3.4"
+    ],
+    "prompt_tokens": 701,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n### Step 1:  #1, h: Chalben;;;{ home:;../,mod:3,modia:",
+    "pred_codes": [
+      "1",
+      "3"
+    ],
+    "gt_codes": [
+      "1.3.5.10",
+      "5.4.14",
+      "5.4.16",
+      "5.4.18"
+    ],
+    "prompt_tokens": 995,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  {3, {3,{} {; of {4,}. {4,;, 4,card, {,]} {,",
+    "pred_codes": [
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "4.10.7.1",
+      "5.2",
+      "5.3.13.3",
+      "5.3.39.3",
+      "5.3.42"
+    ],
+    "prompt_tokens": 973,
+    "mode": "none"
+  },
+  {
+    "pred_text": "## Step 1:  Analyze the problem to identify the type of classification needed.\nThe problem requires determining the most appropriate classification for a given legal case",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "1.2.5",
+      "1.3.4.5"
+    ],
+    "prompt_tokens": 706,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\nLabel:\n\n  2\n  )= \n\n  4\n  4\n  5\n  5",
+    "pred_codes": [
+      "2",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "5.1.1.3.1",
+      "5.3.11",
+      "5.3.3",
+      "5.3.33",
+      "5.3.44"
+    ],
+    "prompt_tokens": 1482,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,., {:#1,1} {#3,3,3}  ; {#3,3,3}",
+    "pred_codes": [
+      "1",
+      "3"
+    ],
+    "gt_codes": [
+      "1.4.9.1",
+      "1.4.9.2",
+      "1.4.9.3",
+      "5.3.13.27.1"
+    ],
+    "prompt_tokens": 763,
+    "mode": "none"
+  },
+  {
+    "pred_text": "{}\n\n### Step 1: H = Is\nA judge of the Constitutional Tribunal may not be elected into judicial office that will be vacated during the next",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "1.1.1.1.2",
+      "1.1.1.2",
+      "1.1.2.4",
+      "1.1.2.5",
+      "1.1.3.2",
+      "1.1.3.3",
+      "1.1.4.1"
+    ],
+    "prompt_tokens": 1751,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this_  can_:\n\n{x3,3,3,3,3,3,3,3,3,3,3,3,3",
+    "pred_codes": [
+      "3"
+    ],
+    "gt_codes": [
+      "1.6.5.5",
+      "3.4",
+      "5.3.5"
+    ],
+    "prompt_tokens": 879,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _code_ ({1,3,3,4,4,5,5,3,3,3,3,3,3,3",
+    "pred_codes": [
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "5.1.1",
+      "5.1.4",
+      "5.1.4.1",
+      "5.3",
+      "5.3.37"
+    ],
+    "prompt_tokens": 1717,
+    "mode": "none"
+  },
+  {
+    "pred_text": "### Step 1:  Definition of the problem\nThe problem is to determine the category of a given legal case summary and to output the ID(s)",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "3.16",
+      "3.21",
+      "3.5",
+      "4.7.15.1",
+      "4.7.15.2.1",
+      "5.1",
+      "5.1.4.2",
+      "5.4.4",
+      "5.4.5"
+    ],
+    "prompt_tokens": 1447,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _set_ of labels. 1,\n;\n2 : ;\n\n  3: ;\n\n  4 ;  4",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "5.4.17",
+      "5.4.3",
+      "5.4.5"
+    ],
+    "prompt_tokens": 2354,
+    "mode": "none"
+  },
+  {
+    "pred_text": "## Step 1: Analyze the problem to identify the hierarchical structure of the legal case summary.\nThe problem is a text describing a legal case, and",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "2.2.2",
+      "5.2.1.4",
+      "5.2.3",
+      "5.3.41.1"
+    ],
+    "prompt_tokens": 615,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n\n## 1. 3\n3\n4\n\n4\n\n4\n\n4\n\n4\n\n4\n\n\n4",
+    "pred_codes": [
+      "1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "3.21",
+      "5.3.13"
+    ],
+    "prompt_tokens": 550,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,,\n1\n3\n,,\n,,\n,,\n,,\n,,\n,,\n,,\n,,\n,,\n,,\n,,\n,,",
+    "pred_codes": [
+      "1",
+      "3"
+    ],
+    "gt_codes": [
+      "2.1.1.4.4",
+      "2.1.3.2.1",
+      "5.3.13.19",
+      "5.3.13.21"
+    ],
+    "prompt_tokens": 685,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Code, Oligarchy, Democracy, Capitalism, Democracy, Capitalism, Capitalism, Capitalism, Capitalism, Capitalism, Capitalism",
+    "pred_codes": [],
+    "gt_codes": [
+      "4.7.2",
+      "4.7.3",
+      "5.3.13.2",
+      "5.3.13.3"
+    ],
+    "prompt_tokens": 844,
+    "mode": "none"
+  },
+  {
+    "pred_text": "{\n\n}\n\nCode;\nCode1;\nCode2\n3 Code1\n3 Code1\n3 Code1\n4 Code3\n4 Code3\n4 Code",
+    "pred_codes": [
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "5.2",
+      "5.3.39.4"
+    ],
+    "prompt_tokens": 565,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <th id=\"1\">#1#;#1,## <th id=\"1,4,3,3, #3, # <",
+    "pred_codes": [
+      "1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "4.5.2",
+      "5.3.13.1.4",
+      "5.3.13.5"
+    ],
+    "prompt_tokens": 1269,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n3\n;3\n4\n ;3 ;] = { a ( p ) - ( p ) ( p ) ( p ) ( p )",
+    "pred_codes": [
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "4.16",
+      "5.3.39.3"
+    ],
+    "prompt_tokens": 1031,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  # (3, {3, { 3.. ( # \\ - # *   { -",
+    "pred_codes": [
+      "3"
+    ],
+    "gt_codes": [
+      "5.1.1.5.2",
+      "5.3.13.27.1",
+      "5.3.13.3"
+    ],
+    "prompt_tokens": 2317,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  is  a  class  for  the  following :\n\nClass  ={\n\n{'0,2,3,1,3,",
+    "pred_codes": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "gt_codes": [
+      "1.3.4.4",
+      "3.20",
+      "3.9",
+      "4.8.3"
+    ],
+    "prompt_tokens": 258,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <div style=\"font-size: 10px; font-style: italic; color: #ff0000; border: 1px solid #cc",
+    "pred_codes": [],
+    "gt_codes": [
+      "3.22",
+      "4.7.1",
+      "5.1",
+      "5.2",
+      "5.3.1",
+      "5.3.13",
+      "5.3.2",
+      "5.3.4"
+    ],
+    "prompt_tokens": 1189,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this Prgm .2-. S 0{}.2 1 6 5 \n,.2 3 3  #",
+    "pred_codes": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "5",
+      "6"
+    ],
+    "gt_codes": [
+      "2.1.1.4.18",
+      "2.2.1.6.5",
+      "5.4.17"
+    ],
+    "prompt_tokens": 1237,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _set_ of labels\n``` { {.., 4, 4, 4 4, 4 4, 4 4",
+    "pred_codes": [
+      "4"
+    ],
+    "gt_codes": [
+      "3.16",
+      "5.3.32",
+      "5.3.5.1"
+    ],
+    "prompt_tokens": 1412,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Collection_:\n  {x\n2 ; 3\n3 ;\n { \n  3\n  ;} {",
+    "pred_codes": [
+      "2",
+      "3"
+    ],
+    "gt_codes": [
+      "3.7",
+      "5.3.18",
+      "5.3.20"
+    ],
+    "prompt_tokens": 874,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _unbound_ list is not a list of labels, it is a dictionary.  A dictionary is a collection of key-value pairs, so it is",
+    "pred_codes": [],
+    "gt_codes": [
+      "3.10",
+      "4.10.5"
+    ],
+    "prompt_tokens": 1820,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this 1  : \n\n## Step 1:  Identify the problem and the goal of the task.\nThe goal is to analyze a",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "4.6.2",
+      "4.6.3.2",
+      "4.7.1.1"
+    ],
+    "prompt_tokens": 650,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,.,,.. \n\n1,, , , , , ,  ,  ,  , ,",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "3.17",
+      "4.7.15.1.4",
+      "5.1.4",
+      "5.4.17",
+      "5.4.3",
+      "5.4.4"
+    ],
+    "prompt_tokens": 997,
+    "mode": "none"
+  },
+  {
+    "pred_text": "### Task/Case ID\n{1,3,={4,4,{,}{,{a\\,or\\:q\\qua}",
+    "pred_codes": [
+      "1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "5.3.27"
+    ],
+    "prompt_tokens": 397,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\nLabel\n{x\n3\n3\n;\n4\n;\n4\n;] x\n4\n   otherwise\n4",
+    "pred_codes": [
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "5.4.13"
+    ],
+    "prompt_tokens": 753,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this )1,\n\n## Step 1:  Analyze the problem to determine the category or label(s) to be used.\nThe problem is to analyze",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "4.10.2",
+      "5.2.1.3",
+      "5.4.14",
+      "5.4.18"
+    ],
+    "prompt_tokens": 1502,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n### Step 1: 1\n,4\n,5\n,5\n,5\n,5\n,5\n,5\n,",
+    "pred_codes": [
+      "1",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "1.1.4.2",
+      "1.5.4.7"
+    ],
+    "prompt_tokens": 1216,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <xref id=\"e\"2\"2> \n\n;1 4\n3)={4 as\n\n{;3 as\n5]",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "3.10",
+      "3.22",
+      "4.10.7.1",
+      "4.6.6",
+      "5.1.4",
+      "5.3.38.4"
+    ],
+    "prompt_tokens": 1400,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this_  is_1({{1,2,3,4,3,5,3,3,3,3,3,3,",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "5.4.17",
+      "5.4.18"
+    ],
+    "prompt_tokens": 875,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n({\n}3\n4\n\n4\n\n4\n4\n4\n4\n4\n4\n4\n4\n4\n4",
+    "pred_codes": [
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "2.1.1.4.4",
+      "2.1.3.2.1",
+      "5.3.18"
+    ],
+    "prompt_tokens": 940,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this is method 1 to 1. :\n\n{\n1: =?{2, method, method, method, {, }{0, {,",
+    "pred_codes": [
+      "0",
+      "1",
+      "2"
+    ],
+    "gt_codes": [
+      "1.2.3",
+      "1.4.10.4"
+    ],
+    "prompt_tokens": 329,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this )1,\n\n1)1)2)2)2)2)2)4,4,3)5,3)5,3",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "2.1.1.4.4",
+      "2.1.3.2.1"
+    ],
+    "prompt_tokens": 1267,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _code_:\nCode ;\nCode1\nCode1. 4\n4 [;]\n4 4\n4 4 [ =",
+    "pred_codes": [
+      "4"
+    ],
+    "gt_codes": [
+      "3.12",
+      "3.14",
+      "3.16",
+      "5.2.2.6",
+      "5.3.19",
+      "5.3.21"
+    ],
+    "prompt_tokens": 1389,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _code_ ({} ) : { ; } { ; } { ; } { ;",
+    "pred_codes": [],
+    "gt_codes": [
+      "3.16",
+      "3.17",
+      "3.19",
+      "4.16",
+      "4.16.1",
+      "5.3.32"
+    ],
+    "prompt_tokens": 1581,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this 1 road : \n\n1\n3\n3\n4\n4\n4\n4\n{ {3, { { } [ # (",
+    "pred_codes": [
+      "1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "3.10",
+      "3.13",
+      "3.16",
+      "3.9"
+    ],
+    "prompt_tokens": 1392,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <({\n\n1\n\n2\n3\n4\n4\n4\n4\n4\n4\n4\n4\n4\n4\n4",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "3.10",
+      "4.17.2",
+      "4.17.2.1"
+    ],
+    "prompt_tokens": 1033,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _struct_ 1,  this _conf_ . \n\n  4  ,\n\n  4  :{ 5 @",
+    "pred_codes": [
+      "1",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "2.1.1.4.4",
+      "2.1.3.2.1",
+      "5.3.2"
+    ],
+    "prompt_tokens": 2253,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n\n## 1.1.1\n1.1. 1\n\n1. \n\n4. \n\n4 ,",
+    "pred_codes": [
+      "1",
+      "1.1",
+      "1.1.1",
+      "4"
+    ],
+    "gt_codes": [
+      "4.7.15.1.3",
+      "4.7.15.1.5",
+      "5.3.13.27",
+      "5.4.10"
+    ],
+    "prompt_tokens": 672,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this 1  :;2\n   this ;    # ;   #    #   #",
+    "pred_codes": [
+      "1",
+      "2"
+    ],
+    "gt_codes": [
+      "3.3",
+      "3.4",
+      "3.9"
+    ],
+    "prompt_tokens": 613,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,.,, 3 2\n,.,, 3,., 5,., 5,., 5,., 5,",
+    "pred_codes": [
+      "2",
+      "3",
+      "5"
+    ],
+    "gt_codes": [
+      "3.9",
+      "4.15",
+      "5.3.17"
+    ],
+    "prompt_tokens": 507,
+    "mode": "none"
+  },
+  {
+    "pred_text": "### Task\n### Text\n\n### Task\n### Step 1\n### Step 1\n### Step 1\n### Step 1\n###",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "3.12",
+      "3.16",
+      "5.3.21",
+      "5.3.22",
+      "5.3.23"
+    ],
+    "prompt_tokens": 1530,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _unbound_ list is not a list of labels, it's a dictionary. 1,2,4,4,4,5,2",
+    "pred_codes": [
+      "1",
+      "2",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "3.14",
+      "3.18",
+      "4.5.2",
+      "5.2.1.1",
+      "5.3.13.1.3",
+      "5.3.14",
+      "5.3.39.3"
+    ],
+    "prompt_tokens": 1804,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  | ( )[ ]{\\ | }else{ }else{ }else{ }else{ }  {}}  {}}  {}}",
+    "pred_codes": [],
+    "gt_codes": [
+      "4.9.7.2"
+    ],
+    "prompt_tokens": 959,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Code, Relation, Theory, Theory, Theory, Theory, Theory, Theory, Theory, Theory, Theory, Theory, Theory, Theory, Theory,",
+    "pred_codes": [],
+    "gt_codes": [
+      "2.1.3.2.1",
+      "5.2.2.1",
+      "5.3.32",
+      "5.3.33.1"
+    ],
+    "prompt_tokens": 1001,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n({\\root:2,Col:2,Item:0},{1,}  { {1,2,3,3,3,",
+    "pred_codes": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "gt_codes": [
+      "3.21",
+      "4.3.1",
+      "4.8.6.1.1",
+      "5.3.29"
+    ],
+    "prompt_tokens": 924,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n{1:={ {2,3,4,{{id:4,{{}}},{{id:4,{{}}},{{}}}}",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "3.10",
+      "3.14",
+      "3.16",
+      "5.3.39"
+    ],
+    "prompt_tokens": 590,
+    "mode": "none"
+  },
+  {
+    "pred_text": "### Task\nThe restrictions imposed on pension payments to pensioners in prison provided by the Law on Pension Maintenance of Citizens limit their constitutional rights to social protection and",
+    "pred_codes": [],
+    "gt_codes": [
+      "2.1.1.4",
+      "2.1.1.4.9",
+      "5.1.1.4.3",
+      "5.2.1.3",
+      "5.4.14"
+    ],
+    "prompt_tokens": 569,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <th id=\"1\">1 th;</thitle>;codebase:/_classes/;base:;base;base;base;base",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "1.3.1",
+      "3.16",
+      "3.18",
+      "5.3.32.1"
+    ],
+    "prompt_tokens": 1573,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this = 1, 3, { 1, 1 2 2 2 3 3 4 5 6 7",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "gt_codes": [
+      "3.16",
+      "3.17",
+      "3.18",
+      "5.1.4",
+      "5.2.2",
+      "5.3.13.3",
+      "5.3.25.1",
+      "5.3.32"
+    ],
+    "prompt_tokens": 1699,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this is def. 1, 3, and 3\n\n\n## Step 1:  This is def. 1\n{ this 1",
+    "pred_codes": [
+      "1",
+      "3"
+    ],
+    "gt_codes": [
+      "2.1.1.1",
+      "3.10",
+      "5.3.2",
+      "5.3.8"
+    ],
+    "prompt_tokens": 1262,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Code_ :,\n\n4;{2, {3,} ;4;{2, {3,}  [4, {5",
+    "pred_codes": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "5.3.13.1.5",
+      "5.3.13.2",
+      "5.3.13.3"
+    ],
+    "prompt_tokens": 1384,
+    "mode": "none"
+  },
+  {
+    "pred_text": "This is not a traditional classification problem. However, I can solve it by creating a dictionary.\n\n## Step 1: Create a dictionary\nD = {1",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "1.3.1.1",
+      "3.19",
+      "3.20",
+      "3.21"
+    ],
+    "prompt_tokens": 1238,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n\n## Step 1: Identify the hierarchy of the given labels\nThe labels are hierarchical, with the most general label having the most specific sub-labels",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "5.3.9"
+    ],
+    "prompt_tokens": 277,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Code, Reli, Relig, Code, Code, Code, Code, Code, Code, Code, Code, Code, Code, Code,",
+    "pred_codes": [],
+    "gt_codes": [
+      "1.4.4",
+      "4.7.1.1"
+    ],
+    "prompt_tokens": 809,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n{4,; {4,; {4,; = ;{5, = ;{5, = ;{5, = ;{",
+    "pred_codes": [
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "5.3.32.1"
+    ],
+    "prompt_tokens": 1379,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Collection_ : 1,é ; {2, ; { , 3 } ; { ,",
+    "pred_codes": [
+      "1",
+      "2",
+      "3"
+    ],
+    "gt_codes": [
+      "1.4.3.3",
+      "1.4.8.7.1",
+      "4.7.8.2",
+      "5.1.1.4.1",
+      "5.3.13.1.3",
+      "5.3.44"
+    ],
+    "prompt_tokens": 740,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this_1. – { ^{2} = ^{3, 4, 5}, ^{4 ^{2} =}  { ^{",
+    "pred_codes": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "4.8.7.1",
+      "4.8.7.2",
+      "5.3.16",
+      "5.3.38"
+    ],
+    "prompt_tokens": 620,
+    "mode": "none"
+  },
+  {
+    "pred_text": "Code: Code: Code, and,,,,,={,}{,}{,}{,}{,}{,}{,}{,},},",
+    "pred_codes": [],
+    "gt_codes": [
+      "2.1.1.4.4",
+      "5.3.13.14"
+    ],
+    "prompt_tokens": 591,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n\n## Step 1:  Determine the hierarchy of the given labels\nThe hierarchy of the given labels is as follows: {4, 3,",
+    "pred_codes": [
+      "1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "5.3.32"
+    ],
+    "prompt_tokens": 528,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _code_ 1, \n  3 ;  3 ;  3 ;  3 ;  3",
+    "pred_codes": [
+      "1",
+      "3"
+    ],
+    "gt_codes": [
+      "3.18",
+      "5.3.21",
+      "5.3.23",
+      "5.3.24",
+      "5.3.44"
+    ],
+    "prompt_tokens": 1355,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <div style=\"font-size: 10px; font-style: italic; color: #ff0000; border: 1px solid #cc",
+    "pred_codes": [],
+    "gt_codes": [
+      "3.17",
+      "5.1.4",
+      "5.2.2.1",
+      "5.3.1",
+      "5.3.33",
+      "5.3.33.1"
+    ],
+    "prompt_tokens": 1080,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this is def. 1, 3, 4, 4, 4, 4, 4, 4, 5 5",
+    "pred_codes": [
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "5.1.4",
+      "5.2.2",
+      "5.4.15",
+      "5.4.3"
+    ],
+    "prompt_tokens": 1259,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <brsans=1> 4\n this  <brsans=3> 4\n  <brsans=4> 4",
+    "pred_codes": [
+      "1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "1.3.5.5",
+      "3.4",
+      "4.4.3",
+      "4.5.2"
+    ],
+    "prompt_tokens": 955,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n({ \n\n\n\n4",
+    "pred_codes": [
+      "4"
+    ],
+    "gt_codes": [
+      "5.3.13.27"
+    ],
+    "prompt_tokens": 1108,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Code, Orit, and Relation_  G0: {...; {;} {3,} {3,1,} {3",
+    "pred_codes": [
+      "1",
+      "3"
+    ],
+    "gt_codes": [
+      "3.4",
+      "4.5.2",
+      "4.5.4.1",
+      "4.5.8",
+      "4.7.7"
+    ],
+    "prompt_tokens": 778,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this is def. 1,..., 4, 4, 4; this is def. 3,..., this inc. 1",
+    "pred_codes": [
+      "1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "4.6.9.3",
+      "5.2.1.3",
+      "5.4.14"
+    ],
+    "prompt_tokens": 1188,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this 1  : { ,{ ,{ , , , , , , , , , ,",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "5.3.1",
+      "5.3.3"
+    ],
+    "prompt_tokens": 939,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n, \n, \n, \n, \n, \n, \n, \n, \n, \n, \n, \n, \n, \n, \n,",
+    "pred_codes": [],
+    "gt_codes": [
+      "5.1.1.3",
+      "5.3.33",
+      "5.3.9"
+    ],
+    "prompt_tokens": 734,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,.,,.. \n\n{ = ,= ,= ,= ,= ,= ,= ,=",
+    "pred_codes": [],
+    "gt_codes": [
+      "4.7.2",
+      "5.3.13",
+      "5.3.13.13",
+      "5.3.17"
+    ],
+    "prompt_tokens": 508,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n\n## 1.1.1\n\n1. \n\n4 ;\n5 ;\n5 ;\n5\n;\n5\n;\n6",
+    "pred_codes": [
+      "1",
+      "1.1.1",
+      "4",
+      "5",
+      "6"
+    ],
+    "gt_codes": [
+      "3.17",
+      "3.18",
+      "4.18",
+      "5.3.1",
+      "5.3.13.22",
+      "5.3.5.1.1"
+    ],
+    "prompt_tokens": 896,
+    "mode": "none"
+  },
+  {
+    "pred_text": "Code\n\nCode\n\nCode\n\nCode\nCode\nCode\nCode\nCode\nCode\nCode\nCode\nCode\nCode\nCode\nCode\nCode",
+    "pred_codes": [],
+    "gt_codes": [
+      "2.3.2",
+      "5.3.13.17",
+      "5.3.13.23.1",
+      "5.3.13.23.2"
+    ],
+    "prompt_tokens": 443,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <div style=\"font-size: 10px; font-style: italic; color: #ff0000; border: 1px solid #ff",
+    "pred_codes": [],
+    "gt_codes": [
+      "3.21",
+      "3.5",
+      "5.2.2.1",
+      "5.4.14"
+    ],
+    "prompt_tokens": 1292,
+    "mode": "none"
+  },
+  {
+    "pred_text": "### Task/Task1\n{\n  '{ \n    ' \n   0\n  ,  {",
+    "pred_codes": [
+      "0"
+    ],
+    "gt_codes": [
+      "3.18",
+      "5.3.18",
+      "5.4.2"
+    ],
+    "prompt_tokens": 482,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this is point 1, : ) 1, 1\n3,, s s.;;;;;;;;-s,..",
+    "pred_codes": [
+      "1",
+      "3"
+    ],
+    "gt_codes": [
+      "2.1.1.4",
+      "2.2.1.3",
+      "3.17",
+      "5.4.20",
+      "5.5.1"
+    ],
+    "prompt_tokens": 1554,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  #1  relation;  this  |  this  |  # { 1 2  # 4  4  5",
+    "pred_codes": [
+      "1",
+      "2",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "3.13",
+      "5.3.13.1.3",
+      "5.3.13.20"
+    ],
+    "prompt_tokens": 621,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this )1,\n)};\n\n### Task\n### Task\n\n### Task\n\n### Task\n\n### Task\n\n### Task\n### Step 1:",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "4.5.4.2"
+    ],
+    "prompt_tokens": 1131,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  #(() { 3 4 [ email] ; 4  # 1 0 6 2 2 2 2",
+    "pred_codes": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "gt_codes": [
+      "3.4",
+      "4.5.2.2",
+      "4.7.4.3.1",
+      "5.3.13.22"
+    ],
+    "prompt_tokens": 1618,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this is def. 1,..., $ # 4  ]; { ;} ; # ; # ;",
+    "pred_codes": [
+      "1",
+      "4"
+    ],
+    "gt_codes": [
+      "5.1.1.4.1",
+      "5.3.12",
+      "5.3.13",
+      "5.3.13.27",
+      "5.3.5",
+      "5.3.5.1.3"
+    ],
+    "prompt_tokens": 1275,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this )1, { { } } {  { } } {  { } } {  {",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "4.10.2",
+      "4.10.7",
+      "4.6.3",
+      "4.8.7"
+    ],
+    "prompt_tokens": 1071,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <div style=\"font-size: 10px; font-style: italic; color: #ff0000;\">{% end {% %} 1",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "5.1.1.3",
+      "5.3.5.1",
+      "5.3.9"
+    ],
+    "prompt_tokens": 1398,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Code, Orit, or Derivable_  --  1\nCode, Orit, or Derivable, X, E,",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "2.1.1.4.4",
+      "5.3.39.1"
+    ],
+    "prompt_tokens": 687,
+    "mode": "none"
+  },
+  {
+    "pred_text": "### Task/Case ID\n{{'1,2,={:2,2}.{3}<{1,}.,; {:2}..",
+    "pred_codes": [
+      "1",
+      "2",
+      "3"
+    ],
+    "gt_codes": [
+      "3.3.3",
+      "3.9",
+      "5.1.4",
+      "5.3.23",
+      "5.3.24"
+    ],
+    "prompt_tokens": 439,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n\n## 1.1.1\n1.1. 1\n  3. \n  3.  \n  3",
+    "pred_codes": [
+      "1",
+      "1.1",
+      "1.1.1",
+      "3"
+    ],
+    "gt_codes": [
+      "2.1.1.3",
+      "2.1.1.4.8",
+      "2.1.3.2.3",
+      "3.13",
+      "3.26",
+      "5",
+      "5.1.4",
+      "5.2.2.1",
+      "5.2.2.11"
+    ],
+    "prompt_tokens": 792,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n{\n 1\n 2\n 4\n 4\n 5\n 5\n 5\n 6",
+    "pred_codes": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "6"
+    ],
+    "gt_codes": [
+      "4.11.2",
+      "4.8.6.3",
+      "5.3.13.17"
+    ],
+    "prompt_tokens": 846,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _code_ 1, \n3, 3, 3, 3, 3, 3, 3, 3,",
+    "pred_codes": [
+      "1",
+      "3"
+    ],
+    "gt_codes": [
+      "1.1.1.1.2",
+      "1.1.2.3",
+      "1.1.3.2",
+      "1.3.1.1",
+      "1.3.5.4",
+      "3.19",
+      "3.22",
+      "4.4.3.3",
+      "4.5.2",
+      "4.5.6",
+      "4.8.6.3"
+    ],
+    "prompt_tokens": 1924,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Code, Oligarchy, Democracy, Law, Property, Civil, Common, Social, Civil, Common, Property, Function, Purpose, Function,",
+    "pred_codes": [],
+    "gt_codes": [
+      "3.9",
+      "5.4.2",
+      "5.4.3",
+      "5.4.4"
+    ],
+    "prompt_tokens": 958,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,.,,, \n\n1:,\n\n\n,.,,\n,., 2, 4, 4, 5, 5,",
+    "pred_codes": [
+      "1",
+      "2",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "4.11.1",
+      "4.16.1",
+      "4.18",
+      "4.4.3.6",
+      "4.5.7",
+      "4.6.2",
+      "5.1.5"
+    ],
+    "prompt_tokens": 519,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _set_ of labels is:\n\n; {,,,,}\n\n1,2,3,3,3,3,3,3,3",
+    "pred_codes": [
+      "1",
+      "2",
+      "3"
+    ],
+    "gt_codes": [
+      "5.4.17",
+      "5.4.19",
+      "5.4.3"
+    ],
+    "prompt_tokens": 827,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this 1 rel\nLabel list\n; {1, 4,!] switch,..-title:divclass-40, -v1.",
+    "pred_codes": [
+      "1",
+      "4",
+      "40"
+    ],
+    "gt_codes": [
+      "3.18",
+      "5.3.32",
+      "5.3.33",
+      "5.3.35",
+      "5.4.19"
+    ],
+    "prompt_tokens": 1787,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n\n## Step 1: Analyze the given text to identify the hierarchical structure of the legal case summary.\nThe text is a simple sentence describing a court",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "1.3.5.15",
+      "5.3.23",
+      "5.3.24"
+    ],
+    "prompt_tokens": 259,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this is a Python code\n L'appréciation de l'illégalité d'un acte administratif incombe à la jurid",
+    "pred_codes": [],
+    "gt_codes": [
+      "1.3.1",
+      "1.3.5",
+      "1.3.5.13",
+      "3.13",
+      "4.10.2"
+    ],
+    "prompt_tokens": 2395,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Set_:\n  ; \n\n{ ; , , , , , , , , , ,",
+    "pred_codes": [],
+    "gt_codes": [
+      "2.1.1.4.4",
+      "3.16",
+      "5.2.2",
+      "5.3.32",
+      "5.3.35",
+      "5.3.39"
+    ],
+    "prompt_tokens": 724,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this is def. 1,..., 3, 3, 3, 3, 3, 3, 3, 3",
+    "pred_codes": [
+      "1",
+      "3"
+    ],
+    "gt_codes": [
+      "2.1.1.4.4",
+      "4.11.2",
+      "5.1.4",
+      "5.3.32",
+      "5.3.36.2"
+    ],
+    "prompt_tokens": 1285,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this_1_2_ = ;\n\n{(1, :) ; 1  [ 5 ] { 3 , 3",
+    "pred_codes": [
+      "1",
+      "3",
+      "5"
+    ],
+    "gt_codes": [
+      "1.3.4.7.4",
+      "4.5.11",
+      "4.5.9",
+      "5.2.2.1",
+      "5.2.2.5",
+      "5.3.1",
+      "5.3.13.1.5"
+    ],
+    "prompt_tokens": 1213,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n\n## 1.1.1\n1.1. 1\n\n1. \n\n1. \n;\n\n\n.....",
+    "pred_codes": [
+      "1",
+      "1.1",
+      "1.1.1"
+    ],
+    "gt_codes": [
+      "4.10.7.1",
+      "5.1.4",
+      "5.3.39.3",
+      "5.3.42",
+      "5.4.18"
+    ],
+    "prompt_tokens": 610,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n\n## 1.1.1\n, \n, \n, \n, {}\n\n## 4. 1\n, 4\n, 4",
+    "pred_codes": [
+      "1",
+      "1.1.1",
+      "4"
+    ],
+    "gt_codes": [
+      "3.10",
+      "4.10.7.1",
+      "5.2.1.1",
+      "5.3.42"
+    ],
+    "prompt_tokens": 627,
+    "mode": "none"
+  },
+  {
+    "pred_text": "Code: Code: Code: Code, { #category, #id } { { { #Code, #Code, #Code, #Code, #Code",
+    "pred_codes": [],
+    "gt_codes": [
+      "1.3.4.8",
+      "2.1.1.1.1",
+      "3.8",
+      "4.7.1.3",
+      "5.3.13.4",
+      "5.5.5"
+    ],
+    "prompt_tokens": 594,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n\n## 1.1.1\n1.1. 1\n\n1. \n\n4. \n\n4 ,",
+    "pred_codes": [
+      "1",
+      "1.1",
+      "1.1.1",
+      "4"
+    ],
+    "gt_codes": [
+      "5.2.2.1"
+    ],
+    "prompt_tokens": 671,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,.,\n\n,={\n\n,,\n\n,,\n\n,,\n\n,,\n\n,,\n\n,,\n\n,,\n\n,,\n\n,,\n\n,,\n\n,,\n\n,,",
+    "pred_codes": [],
+    "gt_codes": [
+      "4.5.3.1",
+      "4.9.4",
+      "4.9.9.1",
+      "5.2.1.4",
+      "5.3.41.1",
+      "5.3.41.2"
+    ],
+    "prompt_tokens": 1187,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _code_ ({} ) ; else :  {; \n{ :: } :: {1} ::",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "5.3.13",
+      "5.3.13.1.2"
+    ],
+    "prompt_tokens": 1572,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this )1,\n\n## Step 1:  Analyze the problem to determine the category or label(s) to be used.\nThe problem requires determining the",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "5.3.39",
+      "5.4.8"
+    ],
+    "prompt_tokens": 1128,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <brfonys canbe\n  { { { { { { { { { { { { { { { { { { { { { { {",
+    "pred_codes": [],
+    "gt_codes": [
+      "4.17.2",
+      "4.17.2.1"
+    ],
+    "prompt_tokens": 1401,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,,\n\n{\n  { \"A\": 48, \"A\": 56, \"A\": 56, \"A\": \"A\", \"",
+    "pred_codes": [
+      "48",
+      "56"
+    ],
+    "gt_codes": [
+      "5.1.1.3",
+      "5.3.33",
+      "5.3.44"
+    ],
+    "prompt_tokens": 881,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <ul class=\"media xlarge media-object\" style=\"padding: 10px 20px;\" class=\"media xlarge media-object\" data-width",
+    "pred_codes": [],
+    "gt_codes": [
+      "3.21",
+      "5.2.1.2.2",
+      "5.3.13.4"
+    ],
+    "prompt_tokens": 959,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _code_ 1, \n  3\n  4  3\n  4       \n  5",
+    "pred_codes": [
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "3.16",
+      "3.17",
+      "5.3.21",
+      "5.3.31",
+      "5.3.32"
+    ],
+    "prompt_tokens": 1412,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this 1  ;\n\n \n  1\n \n  3\n \n  4 : 5 ; 5 ;",
+    "pred_codes": [
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "3.16",
+      "3.19",
+      "4.7.1.2",
+      "4.8.8.2.2",
+      "5.3.13.1.2",
+      "5.3.13.3",
+      "5.3.3"
+    ],
+    "prompt_tokens": 1530,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n({\\rel@ph}  {\\rel@ph}  {\\rel@ph}  {\\rel@ph}  {1}2|",
+    "pred_codes": [
+      "1",
+      "2"
+    ],
+    "gt_codes": [
+      "2.1.1.4",
+      "2.1.2.2",
+      "2.1.2.3",
+      "4.11.1",
+      "4.18",
+      "4.6.2",
+      "5.1.5",
+      "5.2.2",
+      "5.3.1",
+      "5.3.2"
+    ],
+    "prompt_tokens": 1342,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _set_ of labels. 1,\n;; \n;; (c) 2022 The OpenMMLib Authors, All rights reserved.\n;;",
+    "pred_codes": [
+      "1",
+      "2022"
+    ],
+    "gt_codes": [
+      "4.7.4.1.6.2"
+    ],
+    "prompt_tokens": 1262,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _unbound time_ :  {3, 4, 4, 5 ,  1, { } ,",
+    "pred_codes": [
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "3.13",
+      "5.3.13.1.2",
+      "5.3.13.1.3",
+      "5.3.13.2"
+    ],
+    "prompt_tokens": 1964,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,., 3 4\n, 4 3\n, 4 2 5 5 5 5 5 5",
+    "pred_codes": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "5.1.4",
+      "5.3.13.2",
+      "5.3.13.22",
+      "5.3.39.3"
+    ],
+    "prompt_tokens": 510,
+    "mode": "none"
+  },
+  {
+    "pred_text": "This is not a problem, this is a code.\n\n## Step 1: Determine the problem\nThe problem is to determine the category of a given text.",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "3.16",
+      "5.3.8"
+    ],
+    "prompt_tokens": 2140,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  {3, {3, {};} ;... { {4, {... } } { {4, {... } } [",
+    "pred_codes": [
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "3.16",
+      "5.3.27",
+      "5.4.11"
+    ],
+    "prompt_tokens": 975,
+    "mode": "none"
+  },
+  {
+    "pred_text": "Code; One, Two, 47, \n3, 46, { \n 1, \n 4 \n 4 \n 4 \n 4",
+    "pred_codes": [
+      "1",
+      "3",
+      "4",
+      "46",
+      "47"
+    ],
+    "gt_codes": [
+      "1.3.1",
+      "3.3.1",
+      "4.11.1",
+      "4.4.3.6",
+      "4.5.7.3"
+    ],
+    "prompt_tokens": 744,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n### Step 1: 4,\n\n### Step 2: 4, 4\n### Step 3.1  3",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "3.1",
+      "4"
+    ],
+    "gt_codes": [
+      "5.3.13"
+    ],
+    "prompt_tokens": 993,
+    "mode": "none"
+  },
+  {
+    "pred_text": "This is the first time I've seen a problem like this. 2,  # or' l' a 1  ;  2",
+    "pred_codes": [
+      "1",
+      "2"
+    ],
+    "gt_codes": [
+      "2.1.2",
+      "3.10",
+      "3.16",
+      "4.5.3",
+      "4.5.3.4",
+      "4.5.3.4.1",
+      "4.5.4",
+      "4.5.4.1",
+      "5.1.4",
+      "5.3.41.2"
+    ],
+    "prompt_tokens": 3996,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n.)  \n1: Constitutional Justice [ :1, :1, .. 5, : ] {",
+    "pred_codes": [
+      "1",
+      "5"
+    ],
+    "gt_codes": [
+      "5.3.13.8",
+      "5.3.17",
+      "5.3.5.1"
+    ],
+    "prompt_tokens": 1306,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this_1_2{ _3\n1\n3\n3\n3\n4\n4\n4\n4\n4\n4\n4\n4",
+    "pred_codes": [
+      "1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "1.1.4.2",
+      "1.3.5.9",
+      "3.4",
+      "4.5.4.4"
+    ],
+    "prompt_tokens": 859,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n3\n;{4\n4\n4\n4\n4\n4\n4\n4\n4\n4\n4\n4\n4",
+    "pred_codes": [
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "1.2.3",
+      "4.7.13"
+    ],
+    "prompt_tokens": 892,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this is not a request, it is a problem.\n\n## 1.1.1.1.1.1. 1.1. 1",
+    "pred_codes": [
+      "1",
+      "1.1",
+      "1.1.1.1.1.1"
+    ],
+    "gt_codes": [
+      "3.17",
+      "4.7",
+      "5.3.24"
+    ],
+    "prompt_tokens": 2368,
+    "mode": "none"
+  },
+  {
+    "pred_text": "( 1, { 3, 2, 3, {, 3, {, 4, 4,",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "4.10.7.1",
+      "4.5.2",
+      "4.8.1",
+      "4.8.7.2",
+      "4.8.8.1"
+    ],
+    "prompt_tokens": 1469,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\nLabel: \n\n  1\n  1\n  1\n  1\n  1\n  1\n  1",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "1.2.1.3",
+      "1.3.5.9",
+      "3.4"
+    ],
+    "prompt_tokens": 464,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <div style=\"font-size: 10px; font-style: italic; color: #ff0000; border: 1px solid #cc",
+    "pred_codes": [],
+    "gt_codes": [
+      "5.1.4",
+      "5.3.21",
+      "5.3.24",
+      "5.3.33"
+    ],
+    "prompt_tokens": 1052,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <div style=\"font-size: 10px; font-style: italic; color: #ff0000; border: 1px solid #cc",
+    "pred_codes": [],
+    "gt_codes": [
+      "5.3.13.1.3",
+      "5.3.13.26"
+    ],
+    "prompt_tokens": 1039,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _struct_ with\n{ {1,2, { , , 3, , 4, , , ,",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "5.1.1.3",
+      "5.3.1",
+      "5.3.9",
+      "5.4.19"
+    ],
+    "prompt_tokens": 1827,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n{\n   1 |\n    | \n    -- { *.. *................................",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "1.6.2",
+      "5.3.13.13",
+      "5.3.13.14",
+      "5.3.13.15"
+    ],
+    "prompt_tokens": 542,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  is  a  def  and  not  a  def\nLabel:  a, b, 3, 3, 0,",
+    "pred_codes": [
+      "0",
+      "3"
+    ],
+    "gt_codes": [
+      "5.3.15"
+    ],
+    "prompt_tokens": 803,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n\n {,{{1,3,3,4,3,3,3,6,5, {,1,1,1,",
+    "pred_codes": [
+      "1",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "gt_codes": [
+      "1.6.6.1",
+      "3.18",
+      "3.9",
+      "4.7.16.1",
+      "5.3.13.2",
+      "5.3.39.1"
+    ],
+    "prompt_tokens": 912,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this ).. 2,  ;  3  ; 4  &  F  ;  1   h",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "1.6.3",
+      "1.6.5.2",
+      "1.6.5.4",
+      "1.6.9.2",
+      "5.3.39.1"
+    ],
+    "prompt_tokens": 1453,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n\n## 1.1.1\n, \n, \n, \n, \n\n1, 4,\n\n\n3\n, \n\n,",
+    "pred_codes": [
+      "1",
+      "1.1.1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "3.16",
+      "3.18",
+      "5.1.4",
+      "5.3.39.3"
+    ],
+    "prompt_tokens": 652,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <div style=\"font-size: 10px; font-style: italic; color: #ff0000; border: 1px solid transparent;",
+    "pred_codes": [],
+    "gt_codes": [
+      "5.3.13.1.3",
+      "5.3.13.13",
+      "5.3.13.22"
+    ],
+    "prompt_tokens": 1107,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this )1,\n\n)1) 1) 1\n1) 1) 1\n)1) 1\n)1)",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "3.17",
+      "5.3.21",
+      "5.3.23"
+    ],
+    "prompt_tokens": 1059,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Code, Relation, and Elements_  { … …  { 3, 2, { 3, 4,",
+    "pred_codes": [
+      "2",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "4.7.11",
+      "5.3.13.14"
+    ],
+    "prompt_tokens": 817,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n({\\rel: T1, T2, T3, T3, T3, T3, T3, T3, T3",
+    "pred_codes": [],
+    "gt_codes": [
+      "2.3.2",
+      "5.1.1.4.1",
+      "5.1.1.4.2",
+      "5.1.1.4.3",
+      "5.3.13.1.3",
+      "5.3.5.1.3"
+    ],
+    "prompt_tokens": 1323,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  {3, {3, {};} } {; {3, {3, {} } } }\n\n;;;;;;;;;;;;;;",
+    "pred_codes": [
+      "3"
+    ],
+    "gt_codes": [
+      "2.3.4",
+      "5.3.13.2"
+    ],
+    "prompt_tokens": 1584,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  is 2:1\n this  is 3  ;  this  = 1\n5  = 2  ;\n1",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "gt_codes": [
+      "2.1.1.4.11",
+      "2.1.3.2.3",
+      "5.2.2.13",
+      "5.3.38.1"
+    ],
+    "prompt_tokens": 308,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <div style=\"font-size: 10px; font-style: italic; color: #ff0000; border: 1px solid #cc",
+    "pred_codes": [],
+    "gt_codes": [
+      "1.3.4.9",
+      "4.5.6",
+      "5.4.6"
+    ],
+    "prompt_tokens": 1101,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n({\\rel:1,1,1,2,3,3|} 1, { 4,1] 4,]",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "5.3.13.17"
+    ],
+    "prompt_tokens": 1333,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n({\\displaystyle \\text{C}}1\n({\\displaystyle \\text{D}}\\quad\n({\\displaystyle \\text{",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "4.9.7.2",
+      "4.9.8.1",
+      "4.9.8.2",
+      "5.2.1.4",
+      "5.3.41.2"
+    ],
+    "prompt_tokens": 857,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <div style=\"font-size: 10px; font-style: italic; color: black; text-decoration: none; border-bottom: 1px",
+    "pred_codes": [],
+    "gt_codes": [
+      "3.10",
+      "3.17",
+      "3.18",
+      "5.1.4",
+      "5.2",
+      "5.3.13.13"
+    ],
+    "prompt_tokens": 1074,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this_  is not\n\n).:.:.,.Code 1\n)....................................",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "5.3.13.3"
+    ],
+    "prompt_tokens": 506,
+    "mode": "none"
+  },
+  {
+    "pred_text": "### Task/Case ID\n{1,3, = {\n\n### Task/Case/CaseID\n;{1,3, { = {",
+    "pred_codes": [
+      "1",
+      "3"
+    ],
+    "gt_codes": [
+      "4.12.3",
+      "4.16.1",
+      "5.1.4",
+      "5.1.5"
+    ],
+    "prompt_tokens": 378,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <div style=\"font-size: 10px; font-style: italic; color: #ff0000; border: 1px solid #cc",
+    "pred_codes": [],
+    "gt_codes": [
+      "3.16",
+      "5.3.21",
+      "5.3.23"
+    ],
+    "prompt_tokens": 1266,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this )..,\n\n## Step 1:  Determine the hierarchical structure of the problem\nThe problem is hierarchical, with the law case summary as the top-level",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "2.3.2",
+      "3.20",
+      "5.1.1.3",
+      "5.1.4",
+      "5.2.2.11",
+      "5.2.2.12",
+      "5.3.1",
+      "5.3.33",
+      "5.3.45"
+    ],
+    "prompt_tokens": 1139,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this )1,\n)};\n\n this )1,\n\n3, \n\n4, 4\n\n4\n4\n4\n4\n4",
+    "pred_codes": [
+      "1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "2.1.1.3",
+      "5.3.13.17",
+      "5.3.32.1",
+      "5.3.36.3"
+    ],
+    "prompt_tokens": 1229,
+    "mode": "none"
+  },
+  {
+    "pred_text": "Code: Code: Code: Code, {2, {Code {4, {# S 3, S, #3, S, _Resources_",
+    "pred_codes": [
+      "2",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "5.3.39",
+      "5.5.5"
+    ],
+    "prompt_tokens": 584,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  #(() { { ;}() [1] .({{,}{|}[];@|^?){{4,5,6,",
+    "pred_codes": [
+      "1",
+      "4",
+      "5",
+      "6"
+    ],
+    "gt_codes": [
+      "2.1.1.4.4",
+      "3.18",
+      "5.1.1.4.3",
+      "5.1.4",
+      "5.3.13",
+      "5.3.13.1.3",
+      "5.3.13.11",
+      "5.3.13.14",
+      "5.3.13.15",
+      "5.3.13.22",
+      "5.3.13.3",
+      "5.3.13.9",
+      "5.3.36.1"
+    ],
+    "prompt_tokens": 1642,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <div style=\"background-color: #f0f0f0; padding: 5px; border: 1px solid #ccc; border",
+    "pred_codes": [],
+    "gt_codes": [
+      "5.1.1.4.3",
+      "5.3.32",
+      "5.3.33"
+    ],
+    "prompt_tokens": 1831,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  {3, #,?,,]} ; { {/ -  3   & , / - ../",
+    "pred_codes": [
+      "3"
+    ],
+    "gt_codes": [
+      "1",
+      "1.1",
+      "1.4.9.2",
+      "1.6.5.1",
+      "5.3.39.3",
+      "5.4.2"
+    ],
+    "prompt_tokens": 1793,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this_  is_ = { \n\n1 , \n\n3 ,  ,  4 ,  4  [",
+    "pred_codes": [
+      "1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "1.6.5",
+      "3.16",
+      "3.3.1",
+      "3.3.3",
+      "4.9.10",
+      "4.9.3",
+      "4.9.8.1",
+      "5.2.1.4",
+      "5.3.13.19"
+    ],
+    "prompt_tokens": 844,
+    "mode": "none"
+  },
+  {
+    "pred_text": "Code: Code { {2,2, #( { } ), Grounds Code, Code of Criminal Procedure, Code of Civil Procedure, Code of Criminal",
+    "pred_codes": [
+      "2"
+    ],
+    "gt_codes": [
+      "5.2",
+      "5.3.10",
+      "5.3.39.3",
+      "5.3.6"
+    ],
+    "prompt_tokens": 603,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,.,,.. \n\n{x\n,.,, 1, 1, 3, 4, 4, 3, {,",
+    "pred_codes": [
+      "1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "5.3.21"
+    ],
+    "prompt_tokens": 479,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,.,\n\n,,{,,\n,={3, {,={3, {,={3, {,={3, {,={3",
+    "pred_codes": [
+      "3"
+    ],
+    "gt_codes": [
+      "3.26",
+      "5.3.16",
+      "5.3.38.1"
+    ],
+    "prompt_tokens": 1046,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this is not a request\n\n### Text;\nTask:TaskSelect;Category:TaskCategory;Category:TaskCategory2;Category:TaskCategory2\nLabel",
+    "pred_codes": [],
+    "gt_codes": [
+      "1.4.9.2",
+      "3.19",
+      "4.6.6",
+      "5.3.13.19"
+    ],
+    "prompt_tokens": 608,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,.,\n\n, 3, 4, 4, 4, 4, 4, 4,]({{2}",
+    "pred_codes": [
+      "2",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "1.6.1",
+      "5.3.13.6"
+    ],
+    "prompt_tokens": 780,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,.,\n\n, 3, {  \\quad } = {  { }  [ # ]  [",
+    "pred_codes": [
+      "3"
+    ],
+    "gt_codes": [
+      "3.7",
+      "5.2.2.1",
+      "5.3.3"
+    ],
+    "prompt_tokens": 522,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _structure_ on\nCode : \n  { ; , , , , , , , ,",
+    "pred_codes": [],
+    "gt_codes": [
+      "4.7.4.1.6",
+      "5.4.16",
+      "5.4.18"
+    ],
+    "prompt_tokens": 1566,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this is not a problem,  but a code\n\n1:; Code;{0,4,5,4,4,5,5,5",
+    "pred_codes": [
+      "0",
+      "1",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "4.7.2",
+      "5.3.13.17",
+      "5.3.13.22"
+    ],
+    "prompt_tokens": 432,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\nLabel\n{x\n3 ; 2  [\n3\n  * = 3  2\n3\n  *",
+    "pred_codes": [
+      "2",
+      "3"
+    ],
+    "gt_codes": [
+      "5.4.10"
+    ],
+    "prompt_tokens": 556,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _set_ of labels = {3,; {3,;,3,; of,3,;3,;3,;3,",
+    "pred_codes": [
+      "3"
+    ],
+    "gt_codes": [
+      "3.12",
+      "4.7.5",
+      "5.3.13"
+    ],
+    "prompt_tokens": 1611,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n\n## 1.1.1\n1. #,\n\n  4  \n\n  5 \n  5",
+    "pred_codes": [
+      "1",
+      "1.1.1",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "1.2.1.3",
+      "2.1.3.1",
+      "2.2.1.1",
+      "5.1.1.3",
+      "5.1.1.4",
+      "5.3.1",
+      "5.3.2",
+      "5.3.3"
+    ],
+    "prompt_tokens": 666,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n{1, {1,2,3,4,={%4,4, #3,,%9,2,2,3",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "9"
+    ],
+    "gt_codes": [
+      "1.3.5.12",
+      "4.5.11",
+      "4.5.9",
+      "4.7.1",
+      "4.8.6.1.1",
+      "5.2",
+      "5.3.13",
+      "5.3.13.3",
+      "5.4.9"
+    ],
+    "prompt_tokens": 1180,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n### Step 1:  #3,  #3\n(\n,\n,\n,\n,\n,\n,\n,\n,\n,\n,\n,\n,\n,\n,\n,\n,",
+    "pred_codes": [
+      "1",
+      "3"
+    ],
+    "gt_codes": [
+      "1.2.1.11",
+      "3.16",
+      "3.17",
+      "3.18",
+      "5.3.43"
+    ],
+    "prompt_tokens": 536,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\nLabel\n{x\n3\n3, {,, 3, ] , 4  [ 5  [ ]",
+    "pred_codes": [
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "2.1.1.4.4",
+      "2.3",
+      "4.7.9",
+      "5.3.13.13",
+      "5.3.17"
+    ],
+    "prompt_tokens": 550,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this is not a problem, but a code\n\n1:; code/section; 2; 3; 4 {2, 6, type",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "gt_codes": [
+      "5.3.21"
+    ],
+    "prompt_tokens": 304,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n({\n\n### Text\n{\n+-- init\n|  a\n|  a\n|  a\n|  a\n|  a",
+    "pred_codes": [],
+    "gt_codes": [
+      "3.5",
+      "5.1.2",
+      "5.2.1.2.1",
+      "5.2.1.3",
+      "5.2.2.1",
+      "5.3.1",
+      "5.3.44",
+      "5.4.17",
+      "5.4.19",
+      "5.4.3"
+    ],
+    "prompt_tokens": 843,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n({\n}3\n4\n\n4\n;\n4\n\n4\n;\n4\n;\n4\n;\n4\n;",
+    "pred_codes": [
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "5.3.21",
+      "5.3.22",
+      "5.3.23",
+      "5.3.31",
+      "5.3.32.1",
+      "5.3.5"
+    ],
+    "prompt_tokens": 888,
+    "mode": "none"
+  },
+  {
+    "pred_text": "Code; One\nCode; Two; { { },... (7, 0, 0, ( 0, {, ( 0,",
+    "pred_codes": [
+      "0",
+      "7"
+    ],
+    "gt_codes": [
+      "4.5.6.3",
+      "5.1.1.4.2"
+    ],
+    "prompt_tokens": 752,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _unpointed_ pointmas{1,2,3,3], {3,3,3,3,3,5,5",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "gt_codes": [
+      "1",
+      "1.1.1.1.1",
+      "1.3.4.1",
+      "1.4.9.2",
+      "1.5.6.3.1",
+      "1.6.5.2",
+      "2.1.1.1.1",
+      "5.4.16"
+    ],
+    "prompt_tokens": 1929,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _code OJ_ 1\n3) _Constitutional Justice [1]_\n3) _Constitutional Justice [1]_\n3",
+    "pred_codes": [
+      "1",
+      "3"
+    ],
+    "gt_codes": [
+      "1.2.1",
+      "1.3.1",
+      "1.6",
+      "4.5.6",
+      "4.7.13",
+      "4.7.4.1.6.2",
+      "4.7.5",
+      "5.3.13",
+      "5.3.13.14",
+      "5.3.13.20",
+      "5.3.13.8"
+    ],
+    "prompt_tokens": 1544,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n\nThis\n{\n# (1, e40, # {3, 4, # _Default, _DefaultBase, _DefaultDict, _",
+    "pred_codes": [
+      "1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "1.3.4.1",
+      "1.4.9.2",
+      "5.3.13.27",
+      "5.3.13.3.2",
+      "5.3.5.1.1",
+      "5.3.7"
+    ],
+    "prompt_tokens": 581,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this is not a problem\n\n## Step 1: Analyze the text to find a pattern or structure that could be used to create a hierarchy of concepts.",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "3.20",
+      "4.6.2",
+      "4.9.6",
+      "5.3.41.1"
+    ],
+    "prompt_tokens": 463,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <th id=\"1-1\" class=\"return-3 3-3 border-0 3-4 3-1 3-",
+    "pred_codes": [
+      "0",
+      "1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "4.10.7",
+      "5.3.38.4",
+      "5.3.42"
+    ],
+    "prompt_tokens": 1339,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this is def. 1, 3, and\n, \n\n; 4 4 4\n\nrespect;\n\n4 4\n\nrespect",
+    "pred_codes": [
+      "1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "1.6.8",
+      "3.6.2",
+      "4.8.1",
+      "5.3.2",
+      "5.4.19"
+    ],
+    "prompt_tokens": 1080,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this {1,5,3,3, # (4, # (4, # ( 4, 4, 4, 4,",
+    "pred_codes": [
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "1.5.4.2",
+      "3.19",
+      "5.1.1.4.1",
+      "5.3.33.1",
+      "5.3.44"
+    ],
+    "prompt_tokens": 2183,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _code_ (1,2,3,3,3,3,3,3,3,3,3,3,3,3",
+    "pred_codes": [
+      "1",
+      "2",
+      "3"
+    ],
+    "gt_codes": [
+      "3.9",
+      "4.10.4",
+      "5.3.38.2",
+      "5.4.8"
+    ],
+    "prompt_tokens": 1281,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n3\n4\n; {4\n4\n5\n9\n9\n4\n4\n5\n4\n4\n4\n4",
+    "pred_codes": [
+      "3",
+      "4",
+      "5",
+      "9"
+    ],
+    "gt_codes": [
+      "2.1.1.4.4",
+      "2.1.3.2.1",
+      "5.3.39.1",
+      "5.4.19"
+    ],
+    "prompt_tokens": 1018,
+    "mode": "none"
+  },
+  {
+    "pred_text": "This is the first time I have seen a list with a single object, so I will create a new list with the same object. \n\nThis is the first",
+    "pred_codes": [],
+    "gt_codes": [
+      "5.3.4",
+      "5.4.17"
+    ],
+    "prompt_tokens": 3032,
+    "mode": "none"
+  },
+  {
+    "pred_text": "This is not a problem.\n\n## Step 1:  Determine the task\nThe task is to classify a given text into a specific category.\n\n## Step",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "3.20",
+      "5.2",
+      "5.4.17",
+      "5.4.18"
+    ],
+    "prompt_tokens": 259,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n, , 3,, 4,, 5,, 5,]({{2},, {3], [",
+    "pred_codes": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "1.5.4.5",
+      "2.3.8",
+      "4.5.2",
+      "4.5.7.2",
+      "4.5.7.3",
+      "4.6.4.1"
+    ],
+    "prompt_tokens": 829,
+    "mode": "none"
+  },
+  {
+    "pred_text": "Text URI\n This URI\n 1\n URI\n 2\n URI\n 3\n URI\n 4\n URI\n 4\n URI",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "1.1.4.4",
+      "1.3",
+      "3.25",
+      "4.4.3",
+      "4.6.3.2"
+    ],
+    "prompt_tokens": 601,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this )1, { { \n\n 3\n  }  }  {  {",
+    "pred_codes": [
+      "1",
+      "3"
+    ],
+    "gt_codes": [
+      "1.1.4.4",
+      "1.3.2.2",
+      "1.3.4.1",
+      "1.3.4.8",
+      "4.7.1",
+      "5.3.13",
+      "5.3.13.13",
+      "5.3.13.4",
+      "5.3.13.6",
+      "5.3.39"
+    ],
+    "prompt_tokens": 1085,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n({\\rel@ph\\rel@isolayes}{\\mathbf{1}}; \\rel@ph\\rel@isolay",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "3.20",
+      "3.9",
+      "5.3.13"
+    ],
+    "prompt_tokens": 1319,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,.,, 4, 4,, 4, 4, 4, 4, 4,]², 4",
+    "pred_codes": [
+      "4"
+    ],
+    "gt_codes": [
+      "1.4.13",
+      "1.4.3.3",
+      "3.18",
+      "5.3.13.3"
+    ],
+    "prompt_tokens": 1250,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n\n## 1.1.1\n1.1\n\n1.1\n\n1.1\n\n3\n\n\n4",
+    "pred_codes": [
+      "1.1",
+      "1.1.1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "2.2.2",
+      "5.2",
+      "5.3.17",
+      "5.3.39.4"
+    ],
+    "prompt_tokens": 815,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <div style=\"font-size: 14px; font-style: italic; color: #008000; text-align: center;\"> ../#F",
+    "pred_codes": [
+      "008000"
+    ],
+    "gt_codes": [
+      "3.3.1",
+      "4.9.7.1",
+      "5.1.4",
+      "5.3.13.3",
+      "5.3.41.1"
+    ],
+    "prompt_tokens": 1000,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  is:\n\n2\n\n3\n3\n3\n3\n3\n3\n3\n3\n5\n5\n5\n5\n5",
+    "pred_codes": [
+      "2",
+      "3",
+      "5"
+    ],
+    "gt_codes": [
+      "3.4",
+      "4.10.1",
+      "4.8.3",
+      "4.8.4.1",
+      "4.8.7"
+    ],
+    "prompt_tokens": 283,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n\n## 1.1.1\n\n\n\n\n\n\n\n\n\n\n## 3.  1",
+    "pred_codes": [
+      "1",
+      "1.1.1",
+      "3"
+    ],
+    "gt_codes": [
+      "5.1.4",
+      "5.3.13.27"
+    ],
+    "prompt_tokens": 370,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this )1,\n\n## Step 1:  Analyze the problem to determine the category of the given legal case summary.\nThe problem requires determining the category",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "4.5.2",
+      "4.6",
+      "5.1.3",
+      "5.4.14"
+    ],
+    "prompt_tokens": 1174,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  const  : 1\n this  const  : { \n  1,  4,  {  1,  4",
+    "pred_codes": [
+      "1",
+      "4"
+    ],
+    "gt_codes": [
+      "1.5.4.7",
+      "4.4.3.3",
+      "4.7",
+      "4.7.5",
+      "5.3.13",
+      "5.3.13.1",
+      "5.3.13.12"
+    ],
+    "prompt_tokens": 973,
+    "mode": "none"
+  },
+  {
+    "pred_text": "{\n\n}\n\nCode;\nEn;CeC;S4;E5;E6;S5;S4;S4;S4;S4",
+    "pred_codes": [],
+    "gt_codes": [
+      "1.5.1.1",
+      "1.5.4.1",
+      "2.1.3.1",
+      "3.17",
+      "3.8",
+      "4.3.3",
+      "5.3.41.2"
+    ],
+    "prompt_tokens": 707,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _set_ of labels. 1,\n;;; (1, #; (1, #; (1, #; (1, #",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "4.7.2",
+      "4.7.7",
+      "5.3.13.17",
+      "5.3.39"
+    ],
+    "prompt_tokens": 1766,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Code_:\n;\n\nCode:   { );  , , , , , , , , ,",
+    "pred_codes": [],
+    "gt_codes": [
+      "4.5.6"
+    ],
+    "prompt_tokens": 843,
+    "mode": "none"
+  },
+  {
+    "pred_text": "### Task/Case ID\n{};\n\n\n\n## Step 1:  Analyze the given text to identify the main topic or subject of the text.",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "4.6",
+      "5.3.21"
+    ],
+    "prompt_tokens": 444,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n\n## 1.1.1\n1.1. 1\n\n1. \n\n4. \n\n4.",
+    "pred_codes": [
+      "1",
+      "1.1",
+      "1.1.1",
+      "4"
+    ],
+    "gt_codes": [
+      "1.1.4.2",
+      "1.3.4.5",
+      "3.3",
+      "3.4",
+      "3.9",
+      "4.5.4",
+      "4.9.7.2",
+      "5.3.41.1",
+      "5.3.41.2"
+    ],
+    "prompt_tokens": 576,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this_  analysis.html\n  {%={%%{3,3,3kschief1,3schief,4,4",
+    "pred_codes": [
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "5.3.14"
+    ],
+    "prompt_tokens": 862,
+    "mode": "none"
+  },
+  {
+    "pred_text": "{'{1},{3,2,3,4,3,4,4,5,5,3,3,3,3,3",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "4.7.16.2",
+      "4.7.4.1.6.2",
+      "4.7.4.1.6.3",
+      "4.7.5"
+    ],
+    "prompt_tokens": 916,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this_  1: Category , 3 2: { 3, 5 } 3 [, 2 ,",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "gt_codes": [
+      "1.2.2.5",
+      "1.3",
+      "1.4.9.1"
+    ],
+    "prompt_tokens": 322,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n### Step 1: 4\n\n### Step 2: 4\n### Step 3: 3\n### Step 4:",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "1.2.3",
+      "1.6.9.1",
+      "4.7.1"
+    ],
+    "prompt_tokens": 763,
+    "mode": "none"
+  },
+  {
+    "pred_text": "### Task\n### Text\n### Task\n### Task\n### Task\n### Task\n### Task\n### Task\n### Task\n### Task\n###",
+    "pred_codes": [],
+    "gt_codes": [
+      "4.5.4",
+      "4.5.4.1"
+    ],
+    "prompt_tokens": 1473,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _code_ ({} ) : Text\n  {_ 1 :, [ , , , , ,",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "1.3.5.5.1",
+      "2.2.2.1",
+      "3.13",
+      "3.15",
+      "3.9",
+      "4.6.2"
+    ],
+    "prompt_tokens": 1549,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  a  object\n;\n\nG1\nG1, ..\n\n4 : [\n\n9 : [\n\n9 :",
+    "pred_codes": [
+      "4",
+      "9"
+    ],
+    "gt_codes": [
+      "1.3.5.10",
+      "3.9",
+      "4.6.3.2"
+    ],
+    "prompt_tokens": 292,
+    "mode": "none"
+  },
+  {
+    "pred_text": "Code: Code: Code: Code, { #default\n, { #default base, 0, 0, 0, {,, {,",
+    "pred_codes": [
+      "0"
+    ],
+    "gt_codes": [
+      "5.4.20",
+      "5.5.1"
+    ],
+    "prompt_tokens": 567,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n### Step 1:  # Step 1: {0, 0, H, H, H, H, H, H, H",
+    "pred_codes": [
+      "0",
+      "1"
+    ],
+    "gt_codes": [
+      "3.17",
+      "5.3.21"
+    ],
+    "prompt_tokens": 550,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n### Step 1: 4,\n\n### Step 2: 4, 4\n### Step 3. 3\n### Step",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "5.3.32",
+      "5.3.33"
+    ],
+    "prompt_tokens": 1233,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this )1,\n\n## Step 1:  Analyze the problem to determine the category of the given legal case summary.\nThe problem requires us to analyze",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "3.22",
+      "5.3.13.18"
+    ],
+    "prompt_tokens": 1066,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this is a test, so there is no '1' or '2' and only one of '3', '4', and '5' and one",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "5.3.13.1.3"
+    ],
+    "prompt_tokens": 1269,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  # (D)  : \n\n{ ; } ;\n\n({ ) ;\n\n({ ) ;\n\n({ )",
+    "pred_codes": [],
+    "gt_codes": [
+      "3.16",
+      "3.17",
+      "5.3.21"
+    ],
+    "prompt_tokens": 1200,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this )1,\n\n## Step 1:  Analyze the problem to determine the category of the given legal case summary.\nThe problem requires us to analyze",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "1.2.2.5",
+      "4.11.1",
+      "5.1.1",
+      "5.1.1.4.4",
+      "5.1.4",
+      "5.3.19",
+      "5.3.21",
+      "5.4.10",
+      "5.4.11"
+    ],
+    "prompt_tokens": 1279,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,.,,.............. `.... object... object......",
+    "pred_codes": [],
+    "gt_codes": [
+      "3.4",
+      "4.11.2",
+      "4.5.11",
+      "4.5.2.2",
+      "4.5.7",
+      "4.5.8"
+    ],
+    "prompt_tokens": 1020,
+    "mode": "none"
+  },
+  {
+    "pred_text": "### Texte:\nAudio recordings of the accounts of persons heard in a public main hearing could not be ordered to be kept secret, since the matters in the",
+    "pred_codes": [],
+    "gt_codes": [
+      "5.3.13.9",
+      "5.3.32"
+    ],
+    "prompt_tokens": 277,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <div style=\"font-size: 14px; font-style: italic; color: #008000;\"><a href=\"/t/d2/24",
+    "pred_codes": [
+      "008000",
+      "24"
+    ],
+    "gt_codes": [
+      "3.16",
+      "3.18",
+      "5.3.32"
+    ],
+    "prompt_tokens": 1033,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\nLabel:\n\n  2\n\n  3\n\n  4\n\n  5 \n\n  5 \n\n  5",
+    "pred_codes": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "2.1.1.4.4",
+      "2.1.3.2.1",
+      "5.1.1.5.1",
+      "5.3.13.4"
+    ],
+    "prompt_tokens": 678,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <span style=\"font-style: bold 14pt a\">id</span> is <span style=\"font-weight: bold 14pt a\">",
+    "pred_codes": [],
+    "gt_codes": [
+      "3.10",
+      "4.7.12",
+      "5.3.13",
+      "5.3.38.1"
+    ],
+    "prompt_tokens": 1268,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n({\n\n### Text\n,,,,,,,,,,,,,,,,,,,,,,,,,",
+    "pred_codes": [],
+    "gt_codes": [
+      "4.5.3.1",
+      "4.9.4",
+      "5.3.41.1",
+      "5.3.41.2"
+    ],
+    "prompt_tokens": 913,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,,\n\n{\n  { 1   = 2 ,   2 .Incident  [ 2  %  3",
+    "pred_codes": [
+      "1",
+      "2",
+      "3"
+    ],
+    "gt_codes": [
+      "5.2.2.7"
+    ],
+    "prompt_tokens": 516,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <div style=\"font-size: 10px; font-style: italic; color: #ff0000; border: 1px solid #cc",
+    "pred_codes": [],
+    "gt_codes": [
+      "3.17",
+      "3.18",
+      "3.9",
+      "4.6.9.1",
+      "4.6.9.3",
+      "5.2.1.2.2",
+      "5.4.3"
+    ],
+    "prompt_tokens": 1191,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n({\n}3\n4;)={ {3, {3,3,3,3,3,3,3,3,3",
+    "pred_codes": [
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "5.3.1",
+      "5.3.13.22",
+      "5.3.31"
+    ],
+    "prompt_tokens": 988,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this is the first statement, so there is only\n\n5\n; , \n\n; 4\n \n \n; 5",
+    "pred_codes": [
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "5.3.13.27"
+    ],
+    "prompt_tokens": 1284,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <brsandboxing;class={ \"block\", \"text-2xl\" }> <span class=\"text-2xl\">1</span",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "2.3.8",
+      "5.4.3"
+    ],
+    "prompt_tokens": 1583,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\nLabel\n{x\n3,1\n3, :) ;)..\n4\n:?? ;\n3 ; ) ; {,,\n3",
+    "pred_codes": [
+      "1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "3.16",
+      "3.20",
+      "5.1.1.4.3",
+      "5.3.5.1.3",
+      "5.3.5.1.4"
+    ],
+    "prompt_tokens": 722,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this ).. 1, 3, 3, 3, 3, 3, 3, 3, 3, 3",
+    "pred_codes": [
+      "1",
+      "3"
+    ],
+    "gt_codes": [
+      "5.3.13",
+      "5.3.13.17",
+      "5.4.3"
+    ],
+    "prompt_tokens": 1374,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Set_:\n  ; \n\n{ ; , , , , , , , , , ,",
+    "pred_codes": [],
+    "gt_codes": [
+      "5.1.1.5.1",
+      "5.3.39.3"
+    ],
+    "prompt_tokens": 554,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Code_ : {3,; {3,; {3,}; {3,} ; {3,} ;",
+    "pred_codes": [
+      "3"
+    ],
+    "gt_codes": [
+      "1.6.2",
+      "5.3.13.13",
+      "5.3.5.1.3"
+    ],
+    "prompt_tokens": 833,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,.,\n\n, , 1, 2, 3, 4, 4, 5, 5, 5,",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "5.3.31"
+    ],
+    "prompt_tokens": 417,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <div style=\"font-size: 10px; font-style: italic; color: #ff0000; border: 1px solid #cc",
+    "pred_codes": [],
+    "gt_codes": [
+      "1.6.5.3",
+      "3.4",
+      "4.5.8",
+      "5.3.38.1"
+    ],
+    "prompt_tokens": 1405,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  #(() {3, 4 [k, {Error 1, @ baselayer:... }] {!!-..; ( ;",
+    "pred_codes": [
+      "1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "3.16",
+      "5.3.8"
+    ],
+    "prompt_tokens": 1571,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this_  Relief,;\n\n{( 1,3, ) \n\n1  1   h  3.  3",
+    "pred_codes": [
+      "1",
+      "3"
+    ],
+    "gt_codes": [
+      "4.12.3",
+      "4.12.9"
+    ],
+    "prompt_tokens": 654,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this_1_2\n  { else: , { else: , { else: , { [ {",
+    "pred_codes": [],
+    "gt_codes": [
+      "4.9.7.1"
+    ],
+    "prompt_tokens": 871,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <brsandboxs> 1\n this<br:;<brid\n this<br:../_default.png\n this<br:../_default.png",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "5.1.1.3",
+      "5.3.6",
+      "5.3.9"
+    ],
+    "prompt_tokens": 1317,
+    "mode": "none"
+  },
+  {
+    "pred_text": "This is the initial problem.  We have two objects.  The first is the text.  The second is the problem.  We are given the text",
+    "pred_codes": [],
+    "gt_codes": [
+      "5.4.19"
+    ],
+    "prompt_tokens": 2077,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _struct_:\n\nCode; Code; Code; Code; Code; Code; Code; Code; Code; Code; Code; Code; Code; Code",
+    "pred_codes": [],
+    "gt_codes": [
+      "4.10.2",
+      "4.5.6",
+      "4.7.4.1.6",
+      "5.3.13.14"
+    ],
+    "prompt_tokens": 1753,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _code O_2, _code P2, _code P_4, _code P_5, _code P_6, _code",
+    "pred_codes": [],
+    "gt_codes": [
+      "5.3.13.3"
+    ],
+    "prompt_tokens": 1548,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n### Step 1: 1\n,4\n,5\n,5\n,5\n,5\n,5\n,5\n,",
+    "pred_codes": [
+      "1",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "3.3.1",
+      "4.5.3.1",
+      "4.9.3",
+      "4.9.4"
+    ],
+    "prompt_tokens": 846,
+    "mode": "none"
+  },
+  {
+    "pred_text": "### Task/Case ID\n{0:–\n\n### Step 1.1.1.1, 0, Applicable Domains,",
+    "pred_codes": [
+      "0",
+      "1.1.1.1"
+    ],
+    "gt_codes": [
+      "3.17",
+      "3.18",
+      "5.3.39.1",
+      "5.5.1"
+    ],
+    "prompt_tokens": 398,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _struct_ 1,  this _str_ 3,  this _str_  { 3, { }  ;  }",
+    "pred_codes": [
+      "1",
+      "3"
+    ],
+    "gt_codes": [
+      "1.3.4.5",
+      "2.3.10",
+      "2.3.6",
+      "2.3.9",
+      "5.3.13.1.1"
+    ],
+    "prompt_tokens": 1142,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  #2, this 3)  this  [ #3  this  &  #4  this ,  #4  {",
+    "pred_codes": [
+      "2",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "2.2.1.1",
+      "2.2.1.2",
+      "3.15"
+    ],
+    "prompt_tokens": 644,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this non-optional-pick\n{|{l:28-1,k=e4,3,3,3,3,3,3,3",
+    "pred_codes": [
+      "1",
+      "28",
+      "3"
+    ],
+    "gt_codes": [
+      "4.5.11",
+      "4.5.2",
+      "4.6.2"
+    ],
+    "prompt_tokens": 890,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  object  :  {3, 3, #32, {3.amend., } [3.amend. ;  ;",
+    "pred_codes": [
+      "3",
+      "32"
+    ],
+    "gt_codes": [
+      "2.1.1.1.2",
+      "2.1.1.4",
+      "5.2",
+      "5.4.17",
+      "5.4.3"
+    ],
+    "prompt_tokens": 280,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Set_:\n  ; ; ; ; ; ; ; ; ; ; ; ; ;",
+    "pred_codes": [],
+    "gt_codes": [
+      "1.4.14.3",
+      "3.20",
+      "4.7.15.1.3"
+    ],
+    "prompt_tokens": 766,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _code_\n   = \n\n1\n2\n4\n5\n5\n6\n7\n8\n8\n9\n8\n9",
+    "pred_codes": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "gt_codes": [
+      "3.8.1",
+      "4.9.2.1"
+    ],
+    "prompt_tokens": 1563,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _CodeObject_:\n  1\n  3\n  4\n  5\n  5\n  5",
+    "pred_codes": [
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "5.3.13",
+      "5.3.13.10",
+      "5.3.13.15",
+      "5.3.13.28"
+    ],
+    "prompt_tokens": 860,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,.,, 1, 4, 4, 4, 5,, 4,, 4,,, 4",
+    "pred_codes": [
+      "1",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "3.25",
+      "4.4.3.5",
+      "4.5.2.1"
+    ],
+    "prompt_tokens": 1000,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _set_ of labels is empty. \n\n{ ; } { ; ,   { ; : {\n\nid",
+    "pred_codes": [],
+    "gt_codes": [
+      "1.3.1",
+      "2.1.1.4",
+      "3.10",
+      "3.26"
+    ],
+    "prompt_tokens": 1754,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _unbound list_ with\n                { {1,2,3,3,100,9,10,11,2,2,3",
+    "pred_codes": [
+      "1",
+      "10",
+      "100",
+      "11",
+      "2",
+      "3",
+      "9"
+    ],
+    "gt_codes": [
+      "3.16",
+      "5.3.20"
+    ],
+    "prompt_tokens": 1732,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n{1, {1,2, { Global Legal Informatics (GLI) Project, Global Legal Informatics (GLI) Project, Global",
+    "pred_codes": [
+      "1",
+      "2"
+    ],
+    "gt_codes": [
+      "3.20",
+      "5.3.13.19"
+    ],
+    "prompt_tokens": 581,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n\n  {,{{1,3,3,3,3   3,  4,  4   4",
+    "pred_codes": [
+      "1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "5.1.4",
+      "5.3.13",
+      "5.3.13.8",
+      "5.3.24"
+    ],
+    "prompt_tokens": 646,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this is not a problem,  a list. \n\n## Step 1:  Determine the hierarchy of the given problem.\nThe hierarchy of the problem is not",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "4.7.1",
+      "5.3.13.1.1"
+    ],
+    "prompt_tokens": 511,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n({\\rel@phany, {1, \\&@\\, }{\\rel@phany, {\\rel@phany, \\&",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "5.3.13.22",
+      "5.3.5.1.1"
+    ],
+    "prompt_tokens": 1007,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n({\n\n1\n\n2\n\n3\n\n4\n\n5\n={\n\n4\n= {,}{,}{,,\n,,\n,,",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "3.17",
+      "4.8.2",
+      "5.3.39.1"
+    ],
+    "prompt_tokens": 869,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n\n### Task\nTask: Select the most appropriate option IDs from the list of labels.\n\nLabel",
+    "pred_codes": [],
+    "gt_codes": [
+      "1.6.5.4",
+      "2.3.6",
+      "4.4.3",
+      "4.8.3",
+      "4.8.8"
+    ],
+    "prompt_tokens": 775,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n\n## Step 1:  Determine the hierarchy of the given labels\nThe hierarchy of the given labels is as follows: {4, 3,",
+    "pred_codes": [
+      "1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "3.13",
+      "5.4.17",
+      "5.4.5"
+    ],
+    "prompt_tokens": 437,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Code, Relation, Object, Element, Formula, Power, Model, Type, Property, Constant, Operation, Element, Operation, Element, Element,",
+    "pred_codes": [],
+    "gt_codes": [
+      "4.15",
+      "4.8.3",
+      "4.8.7.3"
+    ],
+    "prompt_tokens": 915,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _code_:{#}\n({% noformat %}{% noformat %}\n({% noformat %}1, 1, {#2",
+    "pred_codes": [
+      "1",
+      "2"
+    ],
+    "gt_codes": [
+      "3.10",
+      "3.12",
+      "5.3.13.27.1",
+      "5.3.32"
+    ],
+    "prompt_tokens": 1578,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\nLabel\n{x\n3,1\n3, :) ;}  { {.., 4, 3,.., 3,..",
+    "pred_codes": [
+      "1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "3.16",
+      "3.17",
+      "5.3.17",
+      "5.3.39"
+    ],
+    "prompt_tokens": 618,
+    "mode": "none"
+  },
+  {
+    "pred_text": "### Texte\n\nLa distinction par le sexe est exclue de l'égalité devant la loi de tous les citoyens prévue à l'article",
+    "pred_codes": [],
+    "gt_codes": [
+      "5.2.1.1"
+    ],
+    "prompt_tokens": 294,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Set_:\n  ;({{1, 1, 3, 4, { {2, { @{1",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "5.1.4",
+      "5.4.4"
+    ],
+    "prompt_tokens": 837,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _code_:{{2};}  \n{{\n\n1\n2\n3\n4\n5\n5\n5\n5\n5\n5",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "3.16",
+      "3.9",
+      "4.10.8.1",
+      "5.1.4"
+    ],
+    "prompt_tokens": 1045,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _CodeBlock_. There is no need to _return_ anything.\n\n## Step 1:  Determine the hierarchy of the provided legal case summary.",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "5.3.32.1",
+      "5.3.5"
+    ],
+    "prompt_tokens": 1441,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  # (G2)  , \n \n).( ]/4 / ../   / \\/ \\ \\ \\",
+    "pred_codes": [
+      "4"
+    ],
+    "gt_codes": [
+      "4.4.3",
+      "4.4.6.1.2",
+      "4.5.2"
+    ],
+    "prompt_tokens": 1018,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  # (3, {3, { 3.. ( 3  | 5  |  ) } } {",
+    "pred_codes": [
+      "3",
+      "5"
+    ],
+    "gt_codes": [
+      "1.2.3",
+      "1.3.2.2",
+      "3.26",
+      "4.7.6"
+    ],
+    "prompt_tokens": 1576,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,.,,.. \n\n1 road//, \n, 3\n, 4, \n, 4\n, 4\n, 5",
+    "pred_codes": [
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "3.13",
+      "3.16",
+      "5.3.1",
+      "5.3.13.1.3",
+      "5.3.3",
+      "5.4.4"
+    ],
+    "prompt_tokens": 1134,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n,., 3 3\n, 3 3\n, 3 4 4\n, 4 5 4\n,",
+    "pred_codes": [
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "3.20",
+      "5.1.4",
+      "5.3.13.22"
+    ],
+    "prompt_tokens": 459,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\nLabel\n{x\n3\n3,={}\n3\n4\n;..\n4\n\n3 ;..-}   { {}, (",
+    "pred_codes": [
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "5.3.13",
+      "5.3.41"
+    ],
+    "prompt_tokens": 699,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Set_ . 2  ;  ;  ;  ; ; ; ; ; ; ; ;",
+    "pred_codes": [
+      "2"
+    ],
+    "gt_codes": [
+      "3.16",
+      "3.18",
+      "4.8.3",
+      "5.3.13.1.3",
+      "5.3.13.6"
+    ],
+    "prompt_tokens": 1203,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _set_ with\n  ){;..;.. ; (2,3|;) .. (3|) ;;",
+    "pred_codes": [
+      "2",
+      "3"
+    ],
+    "gt_codes": [
+      "1.4.13",
+      "3.7",
+      "5.2.2.6"
+    ],
+    "prompt_tokens": 1108,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _set_ of labels. 1,\n;\n{\n  4 ;\n  3: base, civil ;\n  4",
+    "pred_codes": [
+      "1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "2.1.1.4.4",
+      "3.15",
+      "3.16",
+      "3.19",
+      "5.1.1.4.3",
+      "5.1.4",
+      "5.3.13.1",
+      "5.3.13.3",
+      "5.3.36.1"
+    ],
+    "prompt_tokens": 1670,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\nLabel\n3\n\n{ { a 1, 2 <, t 0, 0, 0, 0, 0,",
+    "pred_codes": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "gt_codes": [
+      "2.1.1.4.4",
+      "5.3.33"
+    ],
+    "prompt_tokens": 339,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n{1, {2 ; 3 : @  2, * [ 5 @  3,",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "gt_codes": [
+      "5.1.1.2",
+      "5.4.2"
+    ],
+    "prompt_tokens": 1394,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this_  is_ {1,4, {1, 3 , {\\em 2 \\quad 1 \\quad",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "4.4.3.1",
+      "4.5.6.1",
+      "4.5.6.4"
+    ],
+    "prompt_tokens": 813,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Code, Relation 1,_ | ) : Constitutional Justice [1], ; ) : Relation 1",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "2.1.1.4.4",
+      "2.1.3.2.1",
+      "2.3.2",
+      "4.11.1",
+      "5.3.5.1.2"
+    ],
+    "prompt_tokens": 875,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  {   /// }   {x, 1, 3, 4, 0, 0, { }",
+    "pred_codes": [
+      "0",
+      "1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "5.3.13.17"
+    ],
+    "prompt_tokens": 1554,
+    "mode": "none"
+  },
+  {
+    "pred_text": "{(3,3, public,,, ),{(3, i,,,,,,,,,,,,,,,,,",
+    "pred_codes": [
+      "3"
+    ],
+    "gt_codes": [
+      "3.4",
+      "4.4.3.1",
+      "4.5.2.3",
+      "4.5.3.3.1",
+      "4.5.3.4.3",
+      "4.5.6.5",
+      "4.5.7.2",
+      "4.5.7.3"
+    ],
+    "prompt_tokens": 963,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Code, {1, 3, 4, {3, 0, 0, 0, {4, {4, {",
+    "pred_codes": [
+      "0",
+      "1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "2.1.1.4.4",
+      "2.2.1.5",
+      "5.3.13.15",
+      "5.3.13.22",
+      "5.3.5.1.3"
+    ],
+    "prompt_tokens": 775,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this is not a traditional classification problem\n\n## Step 1: Analyze the problem to identify the type of classification needed\nThe problem requires determining the most appropriate",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "3.21",
+      "5.3.39"
+    ],
+    "prompt_tokens": 387,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n({\\rel@ph}  {\\rel@ph}  {\\rel@ph}  {\\rel@ph}  {1}  {\\",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "1.3.1",
+      "1.3.4.12",
+      "3.10",
+      "3.9"
+    ],
+    "prompt_tokens": 1247,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  {3,; ^{1} } ({\n {  }= {\" , { @{   \\ \\",
+    "pred_codes": [
+      "1",
+      "3"
+    ],
+    "gt_codes": [
+      "4.9.8",
+      "5.3.21",
+      "5.3.24"
+    ],
+    "prompt_tokens": 511,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _set_ of labels. {;}{;({{}}\\,{\\mid\\mid\\quad\\quad\\quad\\quad\\quad\\",
+    "pred_codes": [],
+    "gt_codes": [
+      "2.1.1.4.4",
+      "5.3.20",
+      "5.3.3"
+    ],
+    "prompt_tokens": 1673,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <div style=\"font-size: 10px; font-style: italic; color: #ff0000; border: 1px solid #cc",
+    "pred_codes": [],
+    "gt_codes": [
+      "5.1.4",
+      "5.3.10"
+    ],
+    "prompt_tokens": 1062,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n({\\rel:{{\\mathrel{/}}{{\\mathrel/}}{\\rel:{{\\mathrel/}}}}  } 1",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "5.2.1.2"
+    ],
+    "prompt_tokens": 855,
+    "mode": "none"
+  },
+  {
+    "pred_text": "This is the first statement. 1, 1, 1, 1, 1, 1, 1, 1, 1",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "2.3.2",
+      "3.17",
+      "3.18",
+      "3.20",
+      "5.3.19",
+      "5.3.28",
+      "5.3.29.1",
+      "5.5"
+    ],
+    "prompt_tokens": 1409,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this )1,\n\n## Step 1:  Determine the hierarchy of the given labels\nThe hierarchy of the labels is as follows: \n- 1",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "2.1.1.4",
+      "2.1.2.3",
+      "5.3.13.19",
+      "5.3.13.3",
+      "5.3.13.4",
+      "5.3.13.7",
+      "5.3.15"
+    ],
+    "prompt_tokens": 1174,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n({\\rel@ph}  {\\rel@ph}  {\\rel@ph}  {3|}  {\\rel@ph}",
+    "pred_codes": [
+      "3"
+    ],
+    "gt_codes": [
+      "4.9.8",
+      "5.3.21",
+      "5.3.32.1"
+    ],
+    "prompt_tokens": 1376,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _code_ 1, \n  3 ; 4 ; 3 ; 3 ; 3 ; 3",
+    "pred_codes": [
+      "1",
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "5.3.18",
+      "5.3.20",
+      "5.4",
+      "5.4.6"
+    ],
+    "prompt_tokens": 2005,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _code_ ({} is _read_ ({}{,};; ;;;;) ;} _def_ ({{;};;;})",
+    "pred_codes": [],
+    "gt_codes": [
+      "2.1.3.2.1",
+      "2.1.3.3",
+      "4.3.1",
+      "5.1.4",
+      "5.3.32"
+    ],
+    "prompt_tokens": 1523,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  # (3, { {.., # 4, # 5, # 5, h3, h3, h3, h",
+    "pred_codes": [
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "1.3.5.13",
+      "2.3.2",
+      "3.12",
+      "4.7.9",
+      "5.3.13.1.4",
+      "5.3.13.17"
+    ],
+    "prompt_tokens": 1581,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  # (3, : { {.., 4 [ # ( 0 2,  3 [ 3 6 [",
+    "pred_codes": [
+      "0",
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "gt_codes": [
+      "4.8.8.4"
+    ],
+    "prompt_tokens": 1492,
+    "mode": "none"
+  },
+  {
+    "pred_text": "This is not a problem, this is a code.\n\n### Step 1: Determine the task\nThe task is to analyze a text and determine its category step",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "5.3.39"
+    ],
+    "prompt_tokens": 2031,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n3\n4\n; ; \n3\n; \n3\n; \n3\n; \n3\n; \n3\n; \n3\n;",
+    "pred_codes": [
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "5.1.1.3.1",
+      "5.3.5.1",
+      "5.3.9"
+    ],
+    "prompt_tokens": 964,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  | ( )\n{ 1, ;  }  ; ; ; ; ; ; ; ; ;",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "1.3.5.9",
+      "2.2.2",
+      "4.5.4.1",
+      "4.5.4.5"
+    ],
+    "prompt_tokens": 731,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n{1, {2, {3, {4, {4, {5, {4, {4",
+    "pred_codes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "2.1.1.4.4",
+      "2.3",
+      "3.16",
+      "3.18",
+      "3.3",
+      "3.9",
+      "5.1.4",
+      "5.3.19",
+      "5.3.21",
+      "5.3.22",
+      "5.3.31"
+    ],
+    "prompt_tokens": 1235,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <div style=\"font-size: 10px; font-style: italic; color: #ff0000; border: 1px solid #cc",
+    "pred_codes": [],
+    "gt_codes": [
+      "4.5.7.2",
+      "4.9.5",
+      "5.3.21"
+    ],
+    "prompt_tokens": 1147,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\nLabel\n3\n\n.)0, \n\n1\n3\n4\n5\n5\n5\n5\n5\n5\n5\n5",
+    "pred_codes": [
+      "0",
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "5.3.13.3"
+    ],
+    "prompt_tokens": 541,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <brsandboxing>  | \n;:(=:; :-(| | :| :| :| :| :| :| :|",
+    "pred_codes": [],
+    "gt_codes": [
+      "1.3.1.1",
+      "2.2.1.6",
+      "3.12",
+      "4.6.6",
+      "4.7.1.1",
+      "4.7.2",
+      "4.7.9",
+      "5.3.13.3"
+    ],
+    "prompt_tokens": 1659,
+    "mode": "none"
+  },
+  {
+    "pred_text": "{\n\n}\n\n; \n\n4 unicode\n3 unicode\n4 unicode\n4 unicode\n3\n4\n3\n3\n3\n3",
+    "pred_codes": [
+      "3",
+      "4"
+    ],
+    "gt_codes": [
+      "3.13",
+      "5.3.37"
+    ],
+    "prompt_tokens": 643,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Code, or Common Law_  was not a _Court_  (1),  was not a _Source_  (2),",
+    "pred_codes": [
+      "1",
+      "2"
+    ],
+    "gt_codes": [
+      "5.3.13.1.3",
+      "5.3.13.1.5"
+    ],
+    "prompt_tokens": 720,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this )1,\n\n## Step 1:  Determine the hierarchy of the given labels\nThe hierarchy of the given labels is as follows: {0,",
+    "pred_codes": [
+      "0",
+      "1"
+    ],
+    "gt_codes": [
+      "3.10",
+      "3.18",
+      "4.7.4.1",
+      "5.3.13.19",
+      "5.4.4"
+    ],
+    "prompt_tokens": 1141,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this is def. 1,..., { this, 1, h, 1,], 2, 1, $, h,",
+    "pred_codes": [
+      "1",
+      "2"
+    ],
+    "gt_codes": [
+      "5.3.13.19",
+      "5.3.13.20",
+      "5.3.13.28",
+      "5.3.13.6"
+    ],
+    "prompt_tokens": 1258,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  {3, {3, {};} {; {,} of {]} { {}}; {==,} { {}} [ ]",
+    "pred_codes": [
+      "3"
+    ],
+    "gt_codes": [
+      "2.3",
+      "3.22",
+      "4.11.2",
+      "4.6.10.1.2",
+      "5.3.13",
+      "5.3.2"
+    ],
+    "prompt_tokens": 928,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Set_:\n  ; \n\n{ ; 3 } ; { { ; { { { {",
+    "pred_codes": [
+      "3"
+    ],
+    "gt_codes": [
+      "5.3.14"
+    ],
+    "prompt_tokens": 553,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this  is 2:1\n this  is 3  ;  this  = 1\n this  = 3  =",
+    "pred_codes": [
+      "1",
+      "2",
+      "3"
+    ],
+    "gt_codes": [
+      "5.3.13",
+      "5.3.32"
+    ],
+    "prompt_tokens": 412,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _Code, Relation, Class, Model, Theory, Type, Instance, Object, Property, Association, Dimension, Entity, Relationship, Class, Class,",
+    "pred_codes": [],
+    "gt_codes": [
+      "2.1.2",
+      "2.2.2.2",
+      "5.2.2.1",
+      "5.3.1"
+    ],
+    "prompt_tokens": 911,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this is not a traditional classification problem\n\n## Step: \n\nThis is not a traditional classification problem, but rather a classification of a legal case. Therefore, there",
+    "pred_codes": [],
+    "gt_codes": [
+      "5.3.13.17",
+      "5.3.13.28"
+    ],
+    "prompt_tokens": 429,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\n### Step 1: 1\n,4\n,(),(),(),(),(),(),(),(),(),(),(),(),(),(),(),(),(),(),",
+    "pred_codes": [
+      "1",
+      "4"
+    ],
+    "gt_codes": [
+      "5.4.14",
+      "5.4.3",
+      "5.4.4"
+    ],
+    "prompt_tokens": 828,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _code_ 1, \n  3\n  4\n  5\n  5\n  5\n  5",
+    "pred_codes": [
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "2.3.2",
+      "3.13",
+      "4.10.7.1",
+      "5.2.1.1",
+      "5.3.42",
+      "5.4.6"
+    ],
+    "prompt_tokens": 788,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this\nLabel\n{x\n3\n3,{3,4,5,0,3,0,0,0,0,0,0",
+    "pred_codes": [
+      "0",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "5.2.2.11",
+      "5.2.2.12",
+      "5.3.45"
+    ],
+    "prompt_tokens": 653,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this_1. {**1,, {**1, 1, 1,,,,,,,,,,,,,,",
+    "pred_codes": [
+      "1"
+    ],
+    "gt_codes": [
+      "2.1.1.1.1",
+      "5.4.19"
+    ],
+    "prompt_tokens": 641,
+    "mode": "none"
+  },
+  {
+    "pred_text": "{\n\n}\n\nCode;\nCode1;\nCode2;\nCode3\nCode1\nCode2\nCode3\nCode3\nCode4\nCode4\nCode",
+    "pred_codes": [],
+    "gt_codes": [
+      "3.11",
+      "3.18",
+      "3.5",
+      "4.10.2",
+      "5.1.4",
+      "5.4.14",
+      "5.4.18"
+    ],
+    "prompt_tokens": 699,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this )1,\n\n  1 ; ) { 3 ] { 5 ] } \n\n  3 ;",
+    "pred_codes": [
+      "1",
+      "3",
+      "5"
+    ],
+    "gt_codes": [
+      "2.1.3.1",
+      "2.3.2",
+      "3.17",
+      "3.21",
+      "3.3",
+      "4.7.8",
+      "5.3.13.17",
+      "5.3.13.28"
+    ],
+    "prompt_tokens": 1214,
+    "mode": "none"
+  },
+  {
+    "pred_text": "This is the first time I have seen a text with a list of labels.  It seems that the labels are not actually used in the text, but rather",
+    "pred_codes": [],
+    "gt_codes": [
+      "5.3.13.1.3",
+      "5.3.13.2",
+      "5.3.13.3",
+      "5.3.13.4",
+      "5.3.15"
+    ],
+    "prompt_tokens": 2015,
+    "mode": "none"
+  },
+  {
+    "pred_text": "## Step 1: Analyze the hierarchy of the given options\nThe hierarchy of the given options is as follows: {0, 0,",
+    "pred_codes": [
+      "0",
+      "1"
+    ],
+    "gt_codes": [
+      "4.13",
+      "5.3.23"
+    ],
+    "prompt_tokens": 389,
+    "mode": "none"
+  },
+  {
+    "pred_text": "(3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3",
+    "pred_codes": [
+      "3"
+    ],
+    "gt_codes": [
+      "3.13",
+      "4.10.7",
+      "4.6.2",
+      "5.3.38.4"
+    ],
+    "prompt_tokens": 216,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this ).. 4, \n\n4,  6;  6  4 3, 5, 6  6",
+    "pred_codes": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "gt_codes": [
+      "1.4.14",
+      "1.6.2",
+      "2.1.1.4.11",
+      "5.3.13.3",
+      "5.3.17",
+      "5.3.2",
+      "5.3.3",
+      "5.3.5"
+    ],
+    "prompt_tokens": 1523,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this )1,\n\n  1)1)  3)  3)  5;  3)  5 ;",
+    "pred_codes": [
+      "1",
+      "3",
+      "5"
+    ],
+    "gt_codes": [
+      "3.3.1",
+      "4.9.15",
+      "4.9.3",
+      "5.4.9"
+    ],
+    "prompt_tokens": 1052,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this }1, ;) ;) ;1, 1, 1, 1, 1, 1, 1, [4,",
+    "pred_codes": [
+      "1",
+      "4"
+    ],
+    "gt_codes": [
+      "5.3.39.1"
+    ],
+    "prompt_tokens": 1107,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this <div style=\"font-size: 10px; font-style: italic; color: #ff0000; border: 1px solid #cc",
+    "pred_codes": [],
+    "gt_codes": [
+      "3.13",
+      "5.1.1.4.1",
+      "5.3.44"
+    ],
+    "prompt_tokens": 971,
+    "mode": "none"
+  },
+  {
+    "pred_text": "this _code_\n```y\n1\n3\n4\n5\n5\n5\n5\n5\n5\n5\n5\n5\n5",
+    "pred_codes": [
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "gt_codes": [
+      "3.4",
+      "4.8.3",
+      "4.8.4",
+      "4.8.6.2",
+      "4.8.8.1"
+    ],
+    "prompt_tokens": 1969,
+    "mode": "none"
+  }
+]

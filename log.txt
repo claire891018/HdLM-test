@@ -1,0 +1,82 @@
+Filesystem                                                            Size  Used Avail Use% Mounted on
+overlay                                                               393G  374G     0 100% /
+tmpfs                                                                  64M     0   64M   0% /dev
+/dev/mapper/ubuntu--vg-ubuntu--lv                                     393G  374G     0 100% /etc/hosts
+:s3{2xpR4}:primehub                                                   1.0P     0  1.0P   0% /phfs
+10.244.62.16:/                                                        1.2T     0  1.2T   0% /project/soc-20260114102638
+10.199.201.101:/mnt/ssd/nfs/pvc-e13e9c15-16e2-4c9d-acb3-2f544dd9aa37   20G  1.1G   19G   6% /home/jovyan
+10.199.201.111:/mnt/hdd/nfs/soc-20260114102638                        8.0T  256K  8.0T   1% /datasets/soc-20260114102638
+tmpfs                                                                1008G     0 1008G   0% /dev/shm
+tmpfs                                                                 504G   12K  504G   1% /proc/driver/nvidia
+overlay                                                               393G  374G     0 100% /usr/bin/nvidia-smi
+tmpfs                                                                 101G  6.1G   95G   6% /usr/lib/firmware/nvidia/550.54.15/gsp_ga10x.bin
+tmpfs                                                                  64M     0   64M   0% /dev/nvidia3
+tmpfs                                                                 504G     0  504G   0% /proc/acpi
+tmpfs                                                                 504G     0  504G   0% /proc/scsi
+tmpfs                                                                 504G     0  504G   0% /sys/firmware
+0	/dev
+0	/phfs
+0	/sys
+4.0K	/boot
+4.0K	/media
+4.0K	/mnt
+4.0K	/root
+4.0K	/srv
+5.0K	/project
+12K	/proc
+12K	/tmp
+32K	/run
+2.1M	/etc
+3.2M	/primehub-examples
+101M	/var
+1.1G	/home
+8.4G	/usr
+12G	/opt
+192G	/datasets
+213G	/
+512	/home/jovyan/.config/matplotlib
+512	/home/jovyan/.git-credential-cache
+512	/home/jovyan/.ipython
+512	/home/jovyan/.nv/ComputeCache
+1.0K	/home/jovyan/.conda
+1.0K	/home/jovyan/.config
+1.0K	/home/jovyan/.nv
+1.5K	/home/jovyan/.cache/conda
+1.5K	/home/jovyan/.cache/huggingface
+13K	/home/jovyan/HdLM-test/eval
+13K	/home/jovyan/.jupyter/lab
+13K	/home/jovyan/.keras
+14K	/home/jovyan/.jupyter
+25K	/home/jovyan/.cache/matplotlib
+25K	/home/jovyan/.npm
+25K	/home/jovyan/.npm/_logs
+50K	/home/jovyan/.local
+50K	/home/jovyan/.local/share
+61K	/home/jovyan/HdLM-test/.ipynb_checkpoints
+158K	/home/jovyan/HdLM-test/infra
+288K	/home/jovyan/HdLM-test/train
+1.5M	/home/jovyan/HdLM-test/codices_sub_results
+13M	/home/jovyan/HdLM-test/utils
+50M	/home/jovyan/HdLM-test/.git
+227M	/home/jovyan/HdLM-test/data
+291M	/home/jovyan/HdLM-test
+803M	/home/jovyan/.cache
+803M	/home/jovyan/.cache/pip
+1.1G	/home/jovyan
+1.0K	/home/jovyan/.cache/conda/notices
+1.0K	/home/jovyan/.cache/huggingface/hub
+1.5K	/home/jovyan/.cache/conda
+1.5K	/home/jovyan/.cache/huggingface
+25K	/home/jovyan/.cache/matplotlib
+71K	/home/jovyan/.cache/pip/selfcheck
+803M	/home/jovyan/.cache
+803M	/home/jovyan/.cache/pip
+803M	/home/jovyan/.cache/pip/http-v2
+192G	/datasets/soc-20260112144638
+192G	/datasets
+186G	/datasets/soc-20260112144638/exp
+4.7G	/datasets/soc-20260112144638/models
+1.5G	/datasets/soc-20260112144638/hf_cache
+512	/datasets/soc-20260114102638
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         393G  374G     0 100% /

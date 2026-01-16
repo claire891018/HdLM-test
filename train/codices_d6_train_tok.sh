@@ -7,7 +7,10 @@ export NCCL_IB_DISABLE=1
 # ---------------------------
 # Storage / Cache (避免寫爆 /home/jovyan)
 # ---------------------------
-PROJECT_ROOT=/project/soc-20260112144638
+
+# PROJECT_ROOT=/datasets/soc-20260112144638
+PROJECT_ROOT=/datasets/soc-20260114102638
+
 EXP_ROOT=$PROJECT_ROOT/exp
 HF_HOME=$PROJECT_ROOT/hf_cache
 MODEL_DIR=$PROJECT_ROOT/models/Llama-3.2-1B-Instruct
@@ -17,6 +20,8 @@ export TRANSFORMERS_CACHE=$HF_HOME/transformers
 export HF_DATASETS_CACHE=$HF_HOME/datasets
 export TORCH_HOME=$HF_HOME/torch
 export TOKENIZERS_PARALLELISM=false
+
+export MODEL_DIR=$PROJECT_ROOT/models/Llama-3.2-1B-Instruct
 
 mkdir -p "$EXP_ROOT" "$HF_HOME" "$TRANSFORMERS_CACHE" "$HF_DATASETS_CACHE" "$TORCH_HOME" "$MODEL_DIR"
 
@@ -70,6 +75,8 @@ fi
 export HF_DATASETS_OFFLINE=1
 export TRANSFORMERS_OFFLINE=1
 
+export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+
 # ---------------------------
 # Train
 # ---------------------------
@@ -95,8 +102,9 @@ torchrun \
   --cutoff_len 4096 \
   --max_samples 10000000000 \
   --overwrite_cache true \
+  --gradient_checkpointing true \
   --preprocessing_num_workers 8 \
-  --output_dir "$EXP_ROOT/hdlm_codices_depth6_ori_4096" \
+  --output_dir "$EXP_ROOT/hdlm_codices_depth6_ori_4096_epoch8" \
   --overwrite_output_dir true \
   --logging_strategy steps \
   --logging_steps 1 \
@@ -109,7 +117,7 @@ torchrun \
   --per_device_train_batch_size 1 \
   --gradient_accumulation_steps 3 \
   --learning_rate 5.0e-6 \
-  --num_train_epochs 4.0 \
+  --num_train_epochs 8.0 \
   --lr_scheduler_type linear \
   --warmup_ratio 0.0 \
   --weight_decay 0.01 \

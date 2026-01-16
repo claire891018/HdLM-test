@@ -56,6 +56,110 @@
             "response": "assistant"
         }
     },
+    "CODICES-d6-HTC-no-ch3": {
+        "file_name": "/home/jovyan/HdLM-test/data/Depth6/Codices_filter_ch3/alpaca_datasets/codices_train_depth6_no_ch3.json",
+        "formatting": "alpaca",
+        "add_5_thought": true,
+        "has_5_task": true,
+        "columns": {
+            "prompt": "system",
+            "query": "input",
+            "thought_1": "think_1",
+            "subtask_1": "subtask_1",
+            "thought_2": "think_2",
+            "subtask_2": "subtask_2",
+            "thought_3": "think_3",
+            "subtask_3": "subtask_3",
+            "thought_4": "think_4",
+            "subtask_4": "subtask_4",
+            "thought_5": "think_5",
+            "subtask_5": "subtask_5",
+            "response": "assistant"
+        }
+    },
+    "CODICES-d6-HTC-only-ch3": {
+        "file_name": "/home/jovyan/HdLM-test/data/Depth6/Codices_filter_ch3/alpaca_datasets/codices_train_depth6_only_ch3.json",
+        "formatting": "alpaca",
+        "add_5_thought": true,
+        "has_5_task": true,
+        "columns": {
+            "prompt": "system",
+            "query": "input",
+            "thought_1": "think_1",
+            "subtask_1": "subtask_1",
+            "thought_2": "think_2",
+            "subtask_2": "subtask_2",
+            "thought_3": "think_3",
+            "subtask_3": "subtask_3",
+            "thought_4": "think_4",
+            "subtask_4": "subtask_4",
+            "thought_5": "think_5",
+            "subtask_5": "subtask_5",
+            "response": "assistant"
+        }
+    },
+    "CODICES-d6-subset-centralized": {
+        "file_name": "/home/jovyan/HdLM-test/data/Depth6/Codices_subsets_constitutional_controls/centralized/alpaca_datasets/centralized_train_depth6_multilabel_codes.json",
+        "formatting": "alpaca",
+        "add_5_thought": true,
+        "has_5_task": true,
+        "columns": {
+            "prompt": "system",
+            "query": "input",
+            "thought_1": "think_1",
+            "subtask_1": "subtask_1",
+            "thought_2": "think_2",
+            "subtask_2": "subtask_2",
+            "thought_3": "think_3",
+            "subtask_3": "subtask_3",
+            "thought_4": "think_4",
+            "subtask_4": "subtask_4",
+            "thought_5": "think_5",
+            "subtask_5": "subtask_5",
+            "response": "assistant"
+        }
+    },
+    "CODICES-d6-subset-diffuse": {
+        "file_name": "/home/jovyan/HdLM-test/data/Depth6/Codices_subsets_constitutional_controls/diffuse/alpaca_datasets/diffuse_train_depth6_multilabel_codes.json",
+        "formatting": "alpaca",
+        "add_5_thought": true,
+        "has_5_task": true,
+        "columns": {
+            "prompt": "system",
+            "query": "input",
+            "thought_1": "think_1",
+            "subtask_1": "subtask_1",
+            "thought_2": "think_2",
+            "subtask_2": "subtask_2",
+            "thought_3": "think_3",
+            "subtask_3": "subtask_3",
+            "thought_4": "think_4",
+            "subtask_4": "subtask_4",
+            "thought_5": "think_5",
+            "subtask_5": "subtask_5",
+            "response": "assistant"
+        }
+    },
+    "CODICES-d6-subset-other": {
+        "file_name": "/home/jovyan/HdLM-test/data/Depth6/Codices_subsets_constitutional_controls/other/alpaca_datasets/other_train_depth6_multilabel_codes.json",
+        "add_5_thought": true,
+        "has_5_task": true,
+        "columns": {
+            "prompt": "system",
+            "query": "input",
+            "thought_1": "think_1",
+            "subtask_1": "subtask_1",
+            "thought_2": "think_2",
+            "subtask_2": "subtask_2",
+            "thought_3": "think_3",
+            "subtask_3": "subtask_3",
+            "thought_4": "think_4",
+            "subtask_4": "subtask_4",
+            "thought_5": "think_5",
+            "subtask_5": "subtask_5",
+            "response": "assistant"
+        }
+    },
     "WoS-HTC":{
         "file_name": "/workspace/HdLM/data/Depth2/WoS/alpaca_datasets/wos_train_data.json",
         "formatting": "alpaca",

@@ -1,0 +1,4930 @@
+[
+  {
+    "orig_index": 0,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.2.2,1.4.14.3,3.18,4.15,4.6.10.1.2,5.1.3,5.4.14",
+    "assistant_after": "3.18"
+  },
+  {
+    "orig_index": 1,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13,5.3.13.2,5.3.32,5.3.33,5.3.35",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 2,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.33",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 3,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7,4.7.4,4.7.4.1,4.7.7",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 4,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.1.7,1.2.3,3.18,4.7.4.3",
+    "assistant_after": "3.18"
+  },
+  {
+    "orig_index": 5,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.1.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 6,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.5.1.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 7,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.19,5.3.27,5.3.29",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 8,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.3.7,2.3.9,5.2.2.12,5.2.2.6,5.3.33.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 9,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.4,4.8.8",
+    "assistant_after": "3.4"
+  },
+  {
+    "orig_index": 10,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7.11,5.1.1.4.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 11,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.2.12,5.3.32,5.3.33,5.3.34,5.3.39",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 12,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,5.1.1.3,5.3.5.1,5.3.9",
+    "assistant_after": "3.16"
+  },
+  {
+    "orig_index": 13,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.35",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 14,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.3,5.3.35,5.3.36",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 15,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.3,5.3.5.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 16,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.9,5.3.13.6,5.3.31",
+    "assistant_after": "3.9"
+  },
+  {
+    "orig_index": 17,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.12,3.16",
+    "assistant_after": "3.12,3.16"
+  },
+  {
+    "orig_index": 18,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.13,5.1.1.4.3,5.3.3,5.3.32",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 19,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.2.1,2.1.1.4.4,3.13,5.3.13.1.4,5.3.13.14,5.3.13.15,5.3.13.3",
+    "assistant_after": "3.13"
+  },
+  {
+    "orig_index": 20,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.8.3,4.8.4.1,4.8.8.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 21,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.1,5.3.13.1.3,5.3.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 22,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.9.9,5.3.41.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 23,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,5.3.19,5.3.21,5.3.22,5.3.24,5.3.31",
+    "assistant_after": "3.16"
+  },
+  {
+    "orig_index": 24,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.13,5.3.13.14,5.3.13.15,5.3.13.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 25,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.1,2.3.6,5.2.2.2,5.3.39,5.5.5",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 26,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.19,5.2.1.1,5.2.1.3,5.3.42",
+    "assistant_after": "3.19"
+  },
+  {
+    "orig_index": 27,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.21,5.2.1.2.1,5.3.13.27,5.3.13.27.1,5.3.13.3",
+    "assistant_after": "3.21"
+  },
+  {
+    "orig_index": 28,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.3,1.3.5.12,2.1.1.4.13,2.1.1.4.2,2.1.1.4.9,3.10,4.7.1,5.1.1.5.1,5.3.13,5.3.13.20,5.3.13.3,5.3.13.6",
+    "assistant_after": "3.10"
+  },
+  {
+    "orig_index": 29,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7.2,4.7.3,4.7.4.4,5.3.13.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 30,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.3,1.3.2.1,1.4.9.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 31,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.23.1,5.3.14",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 32,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7.15.1.1,5.4.16,5.4.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 33,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.21",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 34,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.3,5.3.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 35,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.4.3,3.6.2,4.18,4.8.1,5.3.2,5.4.19",
+    "assistant_after": "3.6.2"
+  },
+  {
+    "orig_index": 36,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.13,5.1.1.4.3,5.1.4,5.4.19",
+    "assistant_after": "3.13"
+  },
+  {
+    "orig_index": 37,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.1.2,5.3.13.27",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 38,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.17,2.1.3.2.3,2.2.1.1,2.3.6,3.14",
+    "assistant_after": "3.14"
+  },
+  {
+    "orig_index": 39,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.17,5.3.33,5.3.44",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 40,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.1,5.3.13.1.3,5.3.13.17,5.3.13.22,5.3.13.23.1,5.3.13.3.2,5.3.13.6,5.3.5.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 41,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.11,5.3.13.15,5.3.13.9,5.3.27,5.3.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 42,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.27",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 43,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.2.2,2.3.1,3.16,3.21,4.17.2,5.1.4,5.3.39.3,5.4.5",
+    "assistant_after": "3.16,3.21"
+  },
+  {
+    "orig_index": 44,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.13,3.17,3.20,5.3.1,5.3.3,5.3.4,5.3.4.1",
+    "assistant_after": "3.13,3.17,3.20"
+  },
+  {
+    "orig_index": 45,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.11,5.3.13.14,5.3.13.15,5.3.13.9,5.3.27",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 46,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.26,4.17.2,4.17.2.1,5.3.17",
+    "assistant_after": "3.26"
+  },
+  {
+    "orig_index": 47,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.5.11",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 48,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.4,5.3.13.1.3,5.3.42",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 49,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.4.6.1,2.1.1.3,5.3.13",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 50,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.19,5.3.21,5.3.24,5.3.41",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 51,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.18,3.7,4.9.5,5.1.4,5.3.18,5.3.41.2,5.4.9",
+    "assistant_after": "3.18,3.7"
+  },
+  {
+    "orig_index": 52,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.6.9.2,2.3.2,5.1.1.4.3,5.3.13.3,5.3.3,5.3.38.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 53,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,4.6.10.1.2,5.3.17",
+    "assistant_after": "3.10"
+  },
+  {
+    "orig_index": 54,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.3,1.3.5.3,3.2,3.3.3,3.7,3.8",
+    "assistant_after": "3.2,3.3.3,3.7,3.8"
+  },
+  {
+    "orig_index": 55,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.13,3.7,4.5.2.4,4.6.3.2,4.6.6,4.7.13,5.2.2.6,5.3.13.1.5,5.3.13.14,5.3.13.15,5.3.13.19,5.3.13.2",
+    "assistant_after": "3.13,3.7"
+  },
+  {
+    "orig_index": 56,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3,1.3.5.6,1.4.10.4,5.4.21",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 57,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.4.5,3.3.1,4.5.10.3,4.5.3.1,4.9.3,4.9.5,5.3.41.2",
+    "assistant_after": "3.3.1"
+  },
+  {
+    "orig_index": 58,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.2.1.5,5.1.4,5.3.33.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 59,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,3.19,5.3.32,5.3.32.1",
+    "assistant_after": "3.16,3.19"
+  },
+  {
+    "orig_index": 60,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.16",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 61,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.44",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 62,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1,5.2.2.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 63,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.21,5.3.13.3",
+    "assistant_after": "3.21"
+  },
+  {
+    "orig_index": 64,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.4.3,5.3.13.1,5.3.13.3,5.3.36.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 65,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.1.1,2.1.1.4.8,2.1.1.4.9,5.3.45",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 66,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7.2,5.2,5.3.13.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 67,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,3.9,5.3.13.27.1",
+    "assistant_after": "3.10,3.9"
+  },
+  {
+    "orig_index": 68,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.2.2.1.1,5.1.1.4,5.1.4,5.3.1,5.3.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 69,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.1.3,5.3.13.27",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 70,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.2.1.6.1,2.3.3,3.3,4.16.1,4.17.2",
+    "assistant_after": "3.3"
+  },
+  {
+    "orig_index": 71,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.5.11,5.3.13.1,5.3.13.15",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 72,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.2,2.1.1.4.8,2.2.1.1,4.18,5.1.5,5.3.39.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 73,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.2,5.3.2,5.3.3,5.3.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 74,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.1,3.19,5.3.25.1",
+    "assistant_after": "3.19"
+  },
+  {
+    "orig_index": 75,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.1,3.3.2,4.9.2,5.3.29.1",
+    "assistant_after": "3.1,3.3.2"
+  },
+  {
+    "orig_index": 76,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.13",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 77,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.17,5.3.33,5.3.44",
+    "assistant_after": "3.17"
+  },
+  {
+    "orig_index": 78,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.12,3.13,5.3.13,5.3.14",
+    "assistant_after": "3.13"
+  },
+  {
+    "orig_index": 79,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.22,4.17.1.4,5.3.13.17,5.3.32,5.3.36",
+    "assistant_after": "3.22"
+  },
+  {
+    "orig_index": 80,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.22,5.3.13.25",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 81,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.9,4.9.1,4.9.8.1,5.2,5.3.29.1",
+    "assistant_after": "3.9"
+  },
+  {
+    "orig_index": 82,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,3.9,5.1.1.4.3,5.1.4,5.3.32,5.3.36.1",
+    "assistant_after": "3.16,3.9"
+  },
+  {
+    "orig_index": 83,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.19,5.3.33",
+    "assistant_after": "3.19"
+  },
+  {
+    "orig_index": 84,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.3.1,5.3.13.3.2,5.3.13.6,5.3.5",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 85,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.12,3.17,3.7,4.18,5.1.5,5.3.28",
+    "assistant_after": "3.12,3.17,3.7"
+  },
+  {
+    "orig_index": 86,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.18,5.3.39.1",
+    "assistant_after": "3.18"
+  },
+  {
+    "orig_index": 87,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.3.2,3.17,3.20,5.1.4,5.3.13.2,5.3.15,5.3.21,5.3.28,5.3.39",
+    "assistant_after": "3.17,3.20"
+  },
+  {
+    "orig_index": 88,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.1,5.3.3,5.3.5.1,5.3.5.1.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 89,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.3,4.17.2,4.17.2.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 90,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.10.7,5.3.20,5.3.42",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 91,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3,2.1.1.2,2.1.1.4.2,4.5.10,4.5.11,4.5.3.4.1,5.3.18",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 92,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4,3.10,3.15,3.9,5.3.24",
+    "assistant_after": "3.10,3.15,3.9"
+  },
+  {
+    "orig_index": 93,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.4,3.13,5.1.4,5.3.10",
+    "assistant_after": "3.13"
+  },
+  {
+    "orig_index": 94,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.3.5,4.4.3.2,4.4.5.3,4.4.5.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 95,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.4,4.5.9,5.3.13.3",
+    "assistant_after": "3.4"
+  },
+  {
+    "orig_index": 96,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.17,5.3.32,5.3.5",
+    "assistant_after": "3.17"
+  },
+  {
+    "orig_index": 97,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.5.4.7,3.9,5.3.1,5.4.19,5.4.4,5.4.9",
+    "assistant_after": "3.9"
+  },
+  {
+    "orig_index": 98,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.3.1,4.6.5,4.8",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 99,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.1.4.1,1.1.4.2,1.3.2.1,1.3.4.13,1.4.5.2,1.4.9,1.4.9.4,2.3.6,2.3.8,3.4,3.9,4.4.3.2,4.5.2",
+    "assistant_after": "3.4,3.9"
+  },
+  {
+    "orig_index": 100,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.1.3,5.3.13.27",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 101,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,3.11,3.16,3.17,3.18,3.19,3.22,5.2.1.1,5.2.1.2,5.2.1.3,5.3.1,5.3.38.3,5.3.38.4,5.3.42,5.4.14,5.4.16,5.4.17",
+    "assistant_after": "3.10,3.11,3.16,3.17,3.18,3.19,3.22"
+  },
+  {
+    "orig_index": 102,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.5,1.6,2.3.6,3.3,4.7.3,5.3.13.3,5.3.39.1",
+    "assistant_after": "3.3"
+  },
+  {
+    "orig_index": 103,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.9,5.1.4,5.3.13.3",
+    "assistant_after": "3.9"
+  },
+  {
+    "orig_index": 104,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,5.3.13,5.3.13.18,5.3.33,5.4.3",
+    "assistant_after": "3.16"
+  },
+  {
+    "orig_index": 105,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.6.2,5.3.13.27.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 106,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7.15.1.3,5.3.13.27",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 107,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.4,4.11.2,5.4.4",
+    "assistant_after": "3.4"
+  },
+  {
+    "orig_index": 108,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,3.17,3.21,5.1.4,5.4.4,5.4.6",
+    "assistant_after": "3.16,3.17,3.21"
+  },
+  {
+    "orig_index": 109,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.11.2,4.8.3,4.8.8.2.4,5.3.28",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 110,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4,2.1.1.4.4,2.1.3.2.1,3.13,3.8,4.17",
+    "assistant_after": "3.13,3.8"
+  },
+  {
+    "orig_index": 111,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.1,1.3.4.1,1.4.9.1,5.1.4,5.2,5.3.13.3,5.3.38.1,5.3.5",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 112,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.3.2.1,5.3.14,5.3.39.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 113,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.3.2,5.1.1.4.3,5.2.2,5.4.3,5.4.6",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 114,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,3.17,3.4,3.9,4.5.2,4.5.8,4.7.1,5.1.4,5.4.6",
+    "assistant_after": "3.16,3.17,3.4,3.9"
+  },
+  {
+    "orig_index": 115,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.20,4.7.2,5.3.13,5.3.24,5.3.35,5.3.39",
+    "assistant_after": "3.20"
+  },
+  {
+    "orig_index": 116,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.6.10.1,5.3.13.1.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 117,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,3.9,5.3.13,5.3.13.1.2,5.3.13.3",
+    "assistant_after": "3.16,3.9"
+  },
+  {
+    "orig_index": 118,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.1,1.3.3,1.5.4.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 119,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.1.1,1.6.3,3.13,3.15,3.25,4.6.2",
+    "assistant_after": "3.13,3.15,3.25"
+  },
+  {
+    "orig_index": 120,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.2.2,1.4.9.1,1.4.9.2,2.1.1.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 121,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.14,5.3.13.22",
+    "assistant_after": "3.14"
+  },
+  {
+    "orig_index": 122,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.4,2.1.3.2.1,5.3.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 123,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.18,3.4,3.9,4.5.2.2,4.5.7.1,5.3.13,5.3.13.14",
+    "assistant_after": "3.18,3.4,3.9"
+  },
+  {
+    "orig_index": 124,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.6.3.1,5.3.13.1.3,5.3.13.17",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 125,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.22,5.3.13.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 126,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.20,5.3.13.18,5.3.13.3,5.4.6",
+    "assistant_after": "3.20"
+  },
+  {
+    "orig_index": 127,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.1.1,3.20,5.3.13.3,5.4.8",
+    "assistant_after": "3.20"
+  },
+  {
+    "orig_index": 128,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.12,5.3.13.17,5.3.13.27",
+    "assistant_after": "3.12"
+  },
+  {
+    "orig_index": 129,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.9.8,5.3.21",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 130,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.4,5.3.21,5.3.31,5.4.22",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 131,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.9.7.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 132,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.3.1,5.3.3,5.3.9",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 133,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.5,5.3.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 134,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.3,1.3.4.8,5.3.13.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 135,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.3,5.3.32,5.3.44",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 136,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.1.2.1,1.3.5.4,5.2.1.2.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 137,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,3.11,3.4,3.9",
+    "assistant_after": "3.10,3.11,3.4,3.9"
+  },
+  {
+    "orig_index": 138,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.21,5.2.2.4,5.3.6",
+    "assistant_after": "3.21"
+  },
+  {
+    "orig_index": 139,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.35,5.3.6,5.4.13",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 140,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.5.1,5.3.13.23.1,5.3.13.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 141,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.4.9.1,5.3.32.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 142,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,3.4,4.7.1,5.3.13.14,5.3.13.3,5.3.3",
+    "assistant_after": "3.16,3.4"
+  },
+  {
+    "orig_index": 143,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.5,1.6.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 144,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.11.2,4.14,4.6.10.1.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 145,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.4,5.3.13.1.2,5.3.36.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 146,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,3.17,5.1.4,5.3.13.17,5.3.36.2",
+    "assistant_after": "3.16,3.17"
+  },
+  {
+    "orig_index": 147,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.4,5.3.34",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 148,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.6.8,5.3.44,5.4.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 149,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.2.5,1.4.4,3.16,3.17,3.19,5.4.11",
+    "assistant_after": "3.16,3.17,3.19"
+  },
+  {
+    "orig_index": 150,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.4.14,2.1.1.3,2.1.1.4,4.17.1.1,4.17.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 151,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.3,4.7.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 152,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.15,5.3.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 153,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,5.2.1.2,5.2.2.6,5.3.20",
+    "assistant_after": "3.16"
+  },
+  {
+    "orig_index": 154,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.20,5.3.13,5.3.32",
+    "assistant_after": "3.20"
+  },
+  {
+    "orig_index": 155,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.32.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 156,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.28",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 157,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.2,5.3.39,5.4.6",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 158,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.4.3,5.3.32,5.3.33",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 159,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.2.6,5.3.18",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 160,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4,2.3.7,2.3.8,5.1.4,5.4.13,5.4.18",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 161,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,3.17,5.3.13.27,5.3.13.3",
+    "assistant_after": "3.16,3.17"
+  },
+  {
+    "orig_index": 162,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.17,5.3.13.1.3,5.3.32.1,5.3.35,5.3.36.3",
+    "assistant_after": "3.17"
+  },
+  {
+    "orig_index": 163,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.4.14,5.4.16",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 164,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 165,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.4.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 166,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,5.3.33,5.3.44",
+    "assistant_after": "3.16"
+  },
+  {
+    "orig_index": 167,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.14,5.5.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 168,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.3.9,3.13,4.8.3,5.3.2",
+    "assistant_after": "3.13"
+  },
+  {
+    "orig_index": 169,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.8,5.1.1.1,5.3.14",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 170,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.3.6,5.3.39.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 171,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.8",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 172,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.2.2,3.10,3.12,3.22,4.10.7.1,4.8.7,5.2.1.1,5.3.42",
+    "assistant_after": "3.10,3.12,3.22"
+  },
+  {
+    "orig_index": 173,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.6.3,4.8.1,4.8.2,4.8.4,4.8.8.1",
+    "assistant_after": "3.6.3"
+  },
+  {
+    "orig_index": 174,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.1.2,4.5.3.4.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 175,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.26,5.2.2.7",
+    "assistant_after": "3.26"
+  },
+  {
+    "orig_index": 176,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.3,1.3.1,1.6.5.3,1.6.7,1.6.9.1,3.10,3.17,3.26,4.10.7.1,4.8.7.2",
+    "assistant_after": "3.10,3.17,3.26"
+  },
+  {
+    "orig_index": 177,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,3.16,3.17,5.1.4",
+    "assistant_after": "3.10,3.16,3.17"
+  },
+  {
+    "orig_index": 178,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.4,4.7.1,4.7.4.1,5.3.13.14,5.3.13.2",
+    "assistant_after": "3.4"
+  },
+  {
+    "orig_index": 179,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,5.3.13.1.3,5.3.13.28,5.3.13.3.1,5.3.5.1",
+    "assistant_after": "3.16"
+  },
+  {
+    "orig_index": 180,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.1,2.1.1.4.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 181,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.1.4.2,1.3.1,2.3.2,3.19,5.2.1,5.3.39.1",
+    "assistant_after": "3.19"
+  },
+  {
+    "orig_index": 182,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.4.10.1,3.11,3.16,3.17,3.3.2,5.2.1.3,5.3.38.3,5.4.14,5.4.16",
+    "assistant_after": "3.11,3.16,3.17,3.3.2"
+  },
+  {
+    "orig_index": 183,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1,5.2.2.1,5.2.2.6,5.3.33.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 184,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.1.2.1,5.2.2.12",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 185,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.5.4.1,5.3.13.2,5.3.13.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 186,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.3,5.2.1.1,5.3.13.7,5.3.15",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 187,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.21,4.9.8,4.9.9.3,4.9.9.6,5.3.28,5.3.41.3",
+    "assistant_after": "3.21"
+  },
+  {
+    "orig_index": 188,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.21,5.3.23,5.3.31",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 189,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.12,5.3.39.1,5.3.39.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 190,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.11,5.3.5.1.2,5.4.3",
+    "assistant_after": "3.11"
+  },
+  {
+    "orig_index": 191,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.2.1,1.3.5.10,4.3.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 192,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.4.3,1.3.5.8,4.10,4.8.3,4.8.4.1,4.8.8.2.1,4.8.8.2.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 193,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.2.3,5.3.1,5.3.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 194,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.2.1,5.3.1,5.3.33",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 195,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.5,4.11,5.3.26,5.3.5.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 196,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.3,3.13,5.1.1,5.1.4,5.3",
+    "assistant_after": "3.13"
+  },
+  {
+    "orig_index": 197,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.13,3.20,3.9,5.3.12,5.3.17,5.3.5.1.1,5.3.5.1.3",
+    "assistant_after": "3.13,3.20,3.9"
+  },
+  {
+    "orig_index": 198,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.4,3.20,5.1.4,5.3.12,5.3.5,5.3.5.1.1,5.3.5.1.3",
+    "assistant_after": "3.20"
+  },
+  {
+    "orig_index": 199,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.26,5.2.2.4",
+    "assistant_after": "3.26"
+  },
+  {
+    "orig_index": 200,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,5.3.32,5.3.32.1,5.3.36,5.3.36.2,5.3.36.3",
+    "assistant_after": "3.16"
+  },
+  {
+    "orig_index": 201,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.4.3,3.6.3,4.5.2,4.8.2,4.8.8.1,4.8.8.4",
+    "assistant_after": "3.6.3"
+  },
+  {
+    "orig_index": 202,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.1,3.13,4.4.3.5,4.5.2",
+    "assistant_after": "3.13"
+  },
+  {
+    "orig_index": 203,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.26,5.3.16",
+    "assistant_after": "3.26"
+  },
+  {
+    "orig_index": 204,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.5.1.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 205,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.9.1,4.9.7.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 206,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.6.8,3.21,3.6.2,4.8.1,5.3.2,5.3.45,5.4.19",
+    "assistant_after": "3.21,3.6.2"
+  },
+  {
+    "orig_index": 207,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.6.8,3.6.2,4.8.1,5.3.2,5.4.19",
+    "assistant_after": "3.6.2"
+  },
+  {
+    "orig_index": 208,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.3.2.1,3.19,5.3.18,5.3.19",
+    "assistant_after": "3.19"
+  },
+  {
+    "orig_index": 209,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,3.9,5.5.1",
+    "assistant_after": "3.10,3.9"
+  },
+  {
+    "orig_index": 210,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4,5.3.13.9,5.3.21",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 211,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.3,5.3.32,5.3.33,5.4.19",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 212,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.5.2.1,5.4.16",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 213,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,5.1.4,5.3.39,5.4.6",
+    "assistant_after": "3.10"
+  },
+  {
+    "orig_index": 214,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.1,5.3.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 215,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.3,5.1.4,5.2.2.4,5.4.15",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 216,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.20,4.9.8,5.2,5.2.1.4,5.3.21,5.3.23",
+    "assistant_after": "3.20"
+  },
+  {
+    "orig_index": 217,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.3.2,3.16,3.22,4.6.3,4.8,4.8.6.3,5.1.4,5.3.28",
+    "assistant_after": "3.16,3.22"
+  },
+  {
+    "orig_index": 218,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,3.18,5.1.4,5.3.32,5.3.33,5.3.39,5.4.6",
+    "assistant_after": "3.16,3.18"
+  },
+  {
+    "orig_index": 219,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.14,5.3.13,5.3.13.27",
+    "assistant_after": "3.14"
+  },
+  {
+    "orig_index": 220,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.4.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 221,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.12,3.16,3.17,5.1.4,5.3.21,5.4.22",
+    "assistant_after": "3.12,3.16,3.17"
+  },
+  {
+    "orig_index": 222,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.4,3.17,3.18,5.3.22,5.3.31",
+    "assistant_after": "3.17,3.18"
+  },
+  {
+    "orig_index": 223,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.12,3.13,5.1.1,5.3.13.3,5.3.15",
+    "assistant_after": "3.13"
+  },
+  {
+    "orig_index": 224,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.4.13,5.3.38.2,5.3.39.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 225,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.1,5.4.13",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 226,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.4.10",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 227,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.1.2,5.4.10",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 228,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.15,3.16,3.17,3.19,4.5.2.4,5.4.4",
+    "assistant_after": "3.16,3.17,3.19"
+  },
+  {
+    "orig_index": 229,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.12,3.16,5.3.38.1,5.4.4",
+    "assistant_after": "3.12,3.16"
+  },
+  {
+    "orig_index": 230,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.3,1.3.5.5,1.4.6,4.10.7.1,5.2.1.1,5.3.42",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 231,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.4.7.4,1.4.11.1,1.4.5,1.4.6,1.5.1.1,3.1,3.14,3.18,3.3.1,3.4,3.9,4.14,4.4.3.2,4.4.5.3,4.4.6.1.1,4.5.2,5.3.2,5.3.22,5.3.39,5.4.6",
+    "assistant_after": "3.1,3.14,3.18,3.3.1,3.4,3.9"
+  },
+  {
+    "orig_index": 232,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.2.4,1.3.4.5,1.3.4.7.1,4.9.5,5.3.29,5.3.41.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 233,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.17,4.11.2,5.3.13.1.3,5.3.13.27",
+    "assistant_after": "3.17"
+  },
+  {
+    "orig_index": 234,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.2.1,1.3.5.12,3.13,3.22,4.7.1,4.7.2,4.7.4,5.3.13.3.1",
+    "assistant_after": "3.13,3.22"
+  },
+  {
+    "orig_index": 235,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.2.1.5,3.18,5.3.39.3",
+    "assistant_after": "3.18"
+  },
+  {
+    "orig_index": 236,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.3,1.3.1,1.3.5.15,1.6.2,1.6.7,3.12,5.3.13,5.3.39.1,5.3.39.4",
+    "assistant_after": "3.12"
+  },
+  {
+    "orig_index": 237,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.18,2.1.1.4.4,2.2.1.6.5,4.17.2.1,5.3.14",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 238,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13,5.3.13.1.3,5.3.13.10,5.3.13.14,5.3.13.15",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 239,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.17,3.18,3.9,5.3.14,5.3.6",
+    "assistant_after": "3.17,3.18,3.9"
+  },
+  {
+    "orig_index": 240,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.17",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 241,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.4.6.1.1.1,4.4.6.1.1.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 242,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.9,5.3.13.1.5,5.3.39.3",
+    "assistant_after": "3.9"
+  },
+  {
+    "orig_index": 243,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.7,5.2.2.6,5.3.18,5.3.20,5.4.1",
+    "assistant_after": "3.7"
+  },
+  {
+    "orig_index": 244,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.2.11",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 245,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3,2.2.1.2,4.11.1,4.7.11,5.3.13,5.3.13.15",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 246,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.2.2,3.10,3.13,3.19,3.22,5.3.21,5.4.22",
+    "assistant_after": "3.10,3.13,3.19,3.22"
+  },
+  {
+    "orig_index": 247,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.1,4.7.1,4.8.8",
+    "assistant_after": "3.1"
+  },
+  {
+    "orig_index": 248,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.3.2.1,5.3.13,5.3.13.22,5.3.21",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 249,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.1.2,5.3.33",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 250,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.1.2.2,5.4.16",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 251,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.4.2,5.4.20",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 252,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,4.5.2,5.4.10,5.4.11",
+    "assistant_after": "3.16"
+  },
+  {
+    "orig_index": 253,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.6.9,5.2.1.2.2,5.4.9",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 254,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.4.7",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 255,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.8,5.1.1.1.1,5.1.4.2,5.3.10,5.3.13.1.2,5.3.6,5.3.7,5.3.9",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 256,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.17,5.3.13.17,5.3.21,5.3.23",
+    "assistant_after": "3.17"
+  },
+  {
+    "orig_index": 257,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.3.1,5.3.11",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 258,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.17,5.3.13.3,5.3.38.1,5.4.13",
+    "assistant_after": "3.17"
+  },
+  {
+    "orig_index": 259,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.4,5.3.24,5.3.25,5.3.32.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 260,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.17.1.4,4.17.4,5.3.13.20,5.3.17,5.4.19",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 261,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.2.11,5.3.21,5.3.23",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 262,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.4.5,4.8.3,4.8.4.1,4.9.5,4.9.7.1,5.1.1.1.1,5.3.41,5.3.41.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 263,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,5.3.5.1.1",
+    "assistant_after": "3.10"
+  },
+  {
+    "orig_index": 264,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.3.9,3.4,4.10.2,4.10.7,4.6.3.2,4.8.3,4.8.4.1",
+    "assistant_after": "3.4"
+  },
+  {
+    "orig_index": 265,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,5.3.38,5.3.39,5.3.39.1",
+    "assistant_after": "3.10"
+  },
+  {
+    "orig_index": 266,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2,5.3.21",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 267,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.21,5.3.31",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 268,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.2.1,1.3.5.10",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 269,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.21,3.4,4.7.4.1.5,4.7.4.1.6,4.7.4.1.6.3,5.3.13.14,5.4.16",
+    "assistant_after": "3.21,3.4"
+  },
+  {
+    "orig_index": 270,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.2.1,5.3.13.2,5.3.15,5.3.2,5.3.4,5.3.44,5.3.5",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 271,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.2.1,3.11,5.3.20,5.3.39",
+    "assistant_after": "3.11"
+  },
+  {
+    "orig_index": 272,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.1,1.1.4.3,5.1.1.4.1,5.2.2.1,5.2.2.11,5.3.45,5.4.2,5.5.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 273,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.4,4.4.6.1.2,4.6.10.1.3,4.6.6,5.1.3,5.1.5,5.3.12,5.3.2,5.4.19,5.4.9",
+    "assistant_after": "3.4"
+  },
+  {
+    "orig_index": 274,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.27.1,5.3.5.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 275,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.4,5.3.13.2",
+    "assistant_after": "3.4"
+  },
+  {
+    "orig_index": 276,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 277,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,5.4.4",
+    "assistant_after": "3.16"
+  },
+  {
+    "orig_index": 278,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 279,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.17,5.5.1,5.5.2",
+    "assistant_after": "3.17"
+  },
+  {
+    "orig_index": 280,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.8.4.1,4.8.7.2,5.3.13.22",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 281,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.2.1,1.5.4.3,2.1.3.3,2.2.2,3.1,3.6.1,3.8.1,4.3.1,4.3.4,4.5.2,4.5.2.1,4.6.2,4.6.3.2,5.2.2.10,5.2.3",
+    "assistant_after": "3.1,3.6.1,3.8.1"
+  },
+  {
+    "orig_index": 282,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,4.7.15.2,5.3.13.1,5.3.13.1.2,5.3.13.27,5.3.13.3",
+    "assistant_after": "3.16"
+  },
+  {
+    "orig_index": 283,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.1.2,1.3.4.5,1.3.5.9,2.3.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 284,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.2.3,5.3.13.2,5.3.2,5.3.39.3,5.5.5",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 285,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.8,4.3.4,4.9.6,4.9.7.1,5.3.33.1,5.3.41.1,5.3.41.2,5.3.45,5.5.5",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 286,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.23.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 287,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7.4.1,5.3.13,5.3.13.10",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 288,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.4.3,5.3.13.2,5.3.13.3,5.3.13.4,5.3.13.6",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 289,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.5.2.3,4.6.3.2,5.1.1.3,5.4.3,5.4.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 290,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.2.1,5.3.27,5.3.39.3,5.4.8",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 291,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.18,5.3.20,5.4.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 292,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 293,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.4.9.1,4.10.7,4.6.2,5.3.42",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 294,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.1.1,5.3.13.1.3,5.3.13.13",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 295,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.3.2,3.17,5.1.5,5.3.13.1,5.3.13.17,5.3.32.1,5.3.36.3",
+    "assistant_after": "3.17"
+  },
+  {
+    "orig_index": 296,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,3.17,4.11.1,4.18,5.3.13.13,5.3.13.22,5.3.13.24,5.3.13.27,5.3.13.3,5.3.13.6,5.3.5.1.1",
+    "assistant_after": "3.16,3.17"
+  },
+  {
+    "orig_index": 297,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.10,3.13,3.4,3.9,4.6.3.2,5.3.38",
+    "assistant_after": "3.13,3.4,3.9"
+  },
+  {
+    "orig_index": 298,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.9,5.2.1.2,5.2.2.7",
+    "assistant_after": "3.9"
+  },
+  {
+    "orig_index": 299,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.4,5.2.2.11,5.3.32.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 300,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.3,5.3.33",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 301,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.2,5.3.1,5.3.39.3,5.4.13",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 302,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,4.15,4.5.2,5.3.13.1.3",
+    "assistant_after": "3.16"
+  },
+  {
+    "orig_index": 303,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7.1.3,4.7.14,5.3.13.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 304,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.2.1.6",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 305,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.19,5.3.21,5.4.9",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 306,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.13",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 307,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.22,4.8.2,4.8.8,5.3.39,5.4.13",
+    "assistant_after": "3.22"
+  },
+  {
+    "orig_index": 308,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.3.1,3.18,3.20,3.9,4.11.2,5.3.12",
+    "assistant_after": "3.18,3.20,3.9"
+  },
+  {
+    "orig_index": 309,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.4.5.3,2.1.1.3,2.1.1.4.4,3.19,4.17.1.4,5.2,5.3.13.18,5.3.13.20",
+    "assistant_after": "3.19"
+  },
+  {
+    "orig_index": 310,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.2,5.3.3,5.3.32,5.3.39,5.3.5.1,5.4.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 311,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.1.3,5.3.21,5.3.5",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 312,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.4.7.3,1.3.5.2,5.3.13.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 313,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.4,2.1.3.2.2,3.9,4.11.2,4.4.6.1.1.1,4.5.11,5.3.13.17,5.3.13.22,5.3.13.23.1",
+    "assistant_after": "3.9"
+  },
+  {
+    "orig_index": 314,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,3.12,3.14,5.3.38.1",
+    "assistant_after": "3.10,3.12,3.14"
+  },
+  {
+    "orig_index": 315,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.27.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 316,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.1.3,5.3.13.17,5.3.13.23.1,5.3.13.27",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 317,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.4,2.1.1.4.8,5.2.2.10,5.3.13.21",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 318,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.16",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 319,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.4.10,1.3.4.3,4.8.8.2.1,4.8.8.2.4,5.3.21,5.4.6",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 320,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.3.4,5.4.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 321,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.3.1,4.3.4,5.1.3,5.1.4.2,5.3.40,5.4.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 322,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.22,4.16,5.3.13.19,5.3.13.8",
+    "assistant_after": "3.22"
+  },
+  {
+    "orig_index": 323,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.11.1,5.1.1.4.4,5.2.2.6,5.3.18,5.3.20",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 324,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,3.18,5.3.13.17,5.3.13.3",
+    "assistant_after": "3.10,3.18"
+  },
+  {
+    "orig_index": 325,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,3.9,4.7.14",
+    "assistant_after": "3.10,3.9"
+  },
+  {
+    "orig_index": 326,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.12,3.21,3.9",
+    "assistant_after": "3.12,3.21,3.9"
+  },
+  {
+    "orig_index": 327,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.6.2,3.20,5.3.17,5.3.44,5.3.8,5.4.2",
+    "assistant_after": "3.20"
+  },
+  {
+    "orig_index": 328,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.4.6.1.2,4.8.1,4.8.4.1,5.1.5,5.3.12,5.3.2,5.3.25,5.4.19",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 329,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.5.4.7,1.6.8,3.6.2,4.8.1,4.8.3,4.8.4.1,5.3.2,5.4.19",
+    "assistant_after": "3.6.2"
+  },
+  {
+    "orig_index": 330,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.13,3.20,3.25,3.9,4.6.3.2,5.3.13.1.5,5.3.25",
+    "assistant_after": "3.13,3.20,3.25,3.9"
+  },
+  {
+    "orig_index": 331,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.6,5.3.9",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 332,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.39,5.4.13,5.4.20",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 333,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16",
+    "assistant_after": "3.16"
+  },
+  {
+    "orig_index": 334,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.2.1,3.22,4.10,4.10.1,4.6.9,4.6.9.2,4.6.9.3",
+    "assistant_after": "3.22"
+  },
+  {
+    "orig_index": 335,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.8,3.13,5.1.4,5.3.21,5.3.24,5.3.25",
+    "assistant_after": "3.13"
+  },
+  {
+    "orig_index": 336,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,5.3.18,5.3.21,5.3.27",
+    "assistant_after": "3.16"
+  },
+  {
+    "orig_index": 337,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5,1.6,3.10",
+    "assistant_after": "3.10"
+  },
+  {
+    "orig_index": 338,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.6,2.1.1.4.9,3.16,5.4.17,5.4.5",
+    "assistant_after": "3.16"
+  },
+  {
+    "orig_index": 339,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.6.9,5.1.1,5.3.13.13",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 340,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.9,1.4.9.1,3.13,4.10.7.1,4.5.11,4.5.4.1,5.2.1.1",
+    "assistant_after": "3.13"
+  },
+  {
+    "orig_index": 341,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.7,3.5,5.2.2.12,5.4.15",
+    "assistant_after": "3.5"
+  },
+  {
+    "orig_index": 342,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.3,2.2.2.1,4.8.2,4.8.8",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 343,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.2.2.2,3.3,3.4,3.8,4.5.11,4.5.7,4.5.9,4.8.2,4.8.8.2.1",
+    "assistant_after": "3.3,3.4,3.8"
+  },
+  {
+    "orig_index": 344,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,3.11,3.9,5.4.16",
+    "assistant_after": "3.10,3.11,3.9"
+  },
+  {
+    "orig_index": 345,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.18,5.3.32",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 346,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.11.1,5.1.1.4.4,5.3.13.14,5.3.13.6,5.3.21,5.3.27,5.4.11,5.4.17",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 347,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.9,2.3.2,4.5.4,4.5.4.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 348,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.2.2,3.16,3.17,3.18,3.22,3.4,3.6.1,3.9,4.4.3.3,4.4.5.4,4.4.6.1.1.1,4.4.6.1.1.2,4.4.6.1.1.3,5.3.13",
+    "assistant_after": "3.16,3.17,3.18,3.22,3.4,3.6.1,3.9"
+  },
+  {
+    "orig_index": 349,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.3,4.7.1,5.2,5.3.13.14",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 350,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.11.1,4.7.11,5.3.13,5.3.13.26,5.3.13.27",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 351,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.20,3.5,5.2.2.1",
+    "assistant_after": "3.20,3.5"
+  },
+  {
+    "orig_index": 352,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,3.17,5.3.33.1",
+    "assistant_after": "3.16,3.17"
+  },
+  {
+    "orig_index": 353,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,3.16,3.18,3.5,3.9,5.3.39.3",
+    "assistant_after": "3.10,3.16,3.18,3.5,3.9"
+  },
+  {
+    "orig_index": 354,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.3,5.3.8",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 355,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.1,5.3.2,5.4.12",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 356,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7.8.2,5.3.13.15",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 357,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.10.7,5.3.38.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 358,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.9,5.1.4,5.3.13.14,5.3.13.3",
+    "assistant_after": "3.9"
+  },
+  {
+    "orig_index": 359,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.3,5.3.13.2,5.3.2,5.3.3,5.3.4,5.5.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 360,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.1.3,5.3.13.21",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 361,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.18,5.2,5.3.39.3,5.4.19",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 362,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.2.7,5.3.13.1.3,5.3.13.19,5.3.13.3,5.3.13.6,5.3.15",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 363,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7.16.1,5.1.1.4.3,5.3.17,5.3.5.1.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 364,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.15,2.1.1.4.9,3.19,4.5.2,5.2.2.7,5.3.44",
+    "assistant_after": "3.19"
+  },
+  {
+    "orig_index": 365,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.3.1,4.5.3.1,4.5.6",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 366,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.1.1,5.1.3,5.3.13.2,5.3.17,5.3.2,5.3.3,5.3.39,5.3.6,5.3.9,5.5.5",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 367,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.3,1.3.1,2.2.1.6.5,3.13,3.14,3.21",
+    "assistant_after": "3.13,3.14,3.21"
+  },
+  {
+    "orig_index": 368,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.3,5.3.13.3.2,5.3.13.6,5.3.5.1.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 369,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.6.7,3.20,5.3.10,5.3.6",
+    "assistant_after": "3.20"
+  },
+  {
+    "orig_index": 370,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.4,5.3.33,5.3.39",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 371,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.1.3,5.4.14,5.4.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 372,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.17,4.5.1,5.1.1.1,5.2.2,5.3.6,5.3.9,5.4.14",
+    "assistant_after": "3.17"
+  },
+  {
+    "orig_index": 373,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.5.2.3,4.6.1,4.6.2,4.6.3.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 374,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.3.2.1,5.3.14",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 375,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.4.3,4.6.4.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 376,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.12,3.17,5.1.1.4.1,5.2.2.11,5.3.43",
+    "assistant_after": "3.12,3.17"
+  },
+  {
+    "orig_index": 377,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.1,2.1.1.3,3.16,5.3.13,5.3.32",
+    "assistant_after": "3.16"
+  },
+  {
+    "orig_index": 378,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,3.7,5.3.20",
+    "assistant_after": "3.16,3.7"
+  },
+  {
+    "orig_index": 379,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.9.7.2,5.3.32",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 380,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.3,5.5.1",
+    "assistant_after": "3.3"
+  },
+  {
+    "orig_index": 381,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.2,1.2.3,5.3.13.2,5.3.13.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 382,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.15,5.3.21,5.3.23",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 383,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 384,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.13,4.11.1,4.8.8.2.1,5.1.1.4.4,5.2.2,5.3.26",
+    "assistant_after": "3.13"
+  },
+  {
+    "orig_index": 385,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.3,5.3.27,5.3.39.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 386,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.2.2,5.2.3,5.3.13.1.2,5.5.5",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 387,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.4.1,3.13,3.22,5.1.1.4.3,5.2,5.3.1",
+    "assistant_after": "3.13,3.22"
+  },
+  {
+    "orig_index": 388,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.2.1.6.5,4.10.7.1,4.17.2,5.3.42",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 389,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.4,5.3.13.2,5.3.24",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 390,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.9,5.2.2.4,5.3.6,5.3.9",
+    "assistant_after": "3.9"
+  },
+  {
+    "orig_index": 391,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.4.19",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 392,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.2,2.3,3.10,3.18,3.20,5.1.4,5.2,5.3.13.13,5.3.13.15,5.3.39.2",
+    "assistant_after": "3.10,3.18,3.20"
+  },
+  {
+    "orig_index": 393,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.18,3.25,4.10.7,5.2,5.4.17,5.4.6",
+    "assistant_after": "3.18,3.25"
+  },
+  {
+    "orig_index": 394,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7.9,5.3.13.13",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 395,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.1,5.2.2.1,5.2.2.11,5.3.1,5.3.4,5.4.19,5.4.9,5.5.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 396,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,3.16,3.5,5.3.33,5.3.34",
+    "assistant_after": "3.10,3.16,3.5"
+  },
+  {
+    "orig_index": 397,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.29.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 398,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.12,2.3.10,4.6.10.1.3,5.3.13.1.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 399,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,3.17,3.18,5.1.1.4.3,5.3.36.1",
+    "assistant_after": "3.16,3.17,3.18"
+  },
+  {
+    "orig_index": 400,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3,5.3.12,5.3.2,5.3.3,5.3.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 401,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,3.12,3.22,3.9,5.2.2",
+    "assistant_after": "3.10,3.12,3.22,3.9"
+  },
+  {
+    "orig_index": 402,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7.2,4.7.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 403,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.2.1,5.3.39",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 404,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.1,5.1.4,5.2.2,5.3.10,5.3.6",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 405,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.4.10",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 406,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.42",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 407,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.1.1,2.2.2.2,3.13",
+    "assistant_after": "3.13"
+  },
+  {
+    "orig_index": 408,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.5,5.3.13.3,5.4.11",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 409,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.22,5.3.39.3",
+    "assistant_after": "3.22"
+  },
+  {
+    "orig_index": 410,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.12,5.3.2,5.3.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 411,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.1.2.1,5.3.33",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 412,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7.2,5.3.13.15",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 413,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.1.4.4,1.2.3,3.14,3.22,5.3.21,5.3.22",
+    "assistant_after": "3.14,3.22"
+  },
+  {
+    "orig_index": 414,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.11,5.1.4,5.4.10,5.4.11",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 415,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.39.1,5.3.39.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 416,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.2.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 417,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.4,5.3.13.3,5.3.32.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 418,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.7,5.2.2.6,5.3.18",
+    "assistant_after": "3.7"
+  },
+  {
+    "orig_index": 419,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,3.16,5.1.4,5.3.39.3",
+    "assistant_after": "3.10,3.16"
+  },
+  {
+    "orig_index": 420,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.4.1,3.14,3.9,5.3.1,5.3.2,5.3.3",
+    "assistant_after": "3.14,3.9"
+  },
+  {
+    "orig_index": 421,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.17,3.18,3.19,3.9,5.3.13.13,5.3.13.3,5.3.39.3",
+    "assistant_after": "3.17,3.18,3.19,3.9"
+  },
+  {
+    "orig_index": 422,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.39.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 423,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.5.2,4.7.2,5.3.13.3,5.3.17",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 424,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.18,5.3.39,5.3.39.1",
+    "assistant_after": "3.18"
+  },
+  {
+    "orig_index": 425,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.12,3.16,5.3.13.1.1,5.3.13.1.3,5.3.13.2,5.3.13.8,5.3.5.1",
+    "assistant_after": "3.12,3.16"
+  },
+  {
+    "orig_index": 426,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.4.1,5.3.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 427,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.18,3.20,5.3.32.1,5.3.43,5.4.19",
+    "assistant_after": "3.18,3.20"
+  },
+  {
+    "orig_index": 428,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7.15,5.1.1.4.3,5.3.13.27",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 429,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.13,3.4,4.10.7.1,4.5.7,5.3.6",
+    "assistant_after": "3.13,3.4"
+  },
+  {
+    "orig_index": 430,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.13,4.6.3.2,5.1.4,5.3.39.3,5.4.6",
+    "assistant_after": "3.13"
+  },
+  {
+    "orig_index": 431,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.1.7,1.4.4.1,2.1.2.2,2.1.2.3,4.14",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 432,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.17,5.3.13.22",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 433,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.19,5.3.13.20,5.3.13.27,5.3.32,5.3.33",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 434,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.1.1,5.3.13.11",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 435,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.3.1,4.9.4,5.2.1.4,5.2.2.2,5.3.41.1",
+    "assistant_after": "3.3.1"
+  },
+  {
+    "orig_index": 436,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.17,4.11.2,5.3.32.1,5.3.35",
+    "assistant_after": "3.17"
+  },
+  {
+    "orig_index": 437,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3,3.16,3.20,4.5.10,5.3.21,5.3.27",
+    "assistant_after": "3.16,3.20"
+  },
+  {
+    "orig_index": 438,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.5.2,5.3.13,5.3.13.15,5.3.41.2,5.3.5.1,5.3.6",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 439,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.1,4.8.4,4.8.7,4.8.8",
+    "assistant_after": "3.1"
+  },
+  {
+    "orig_index": 440,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.2.2,5.2.1.3,5.2.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 441,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7.2,5.3.13.1.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 442,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.8,3.25,4.8.8,5.1.1,5.1.5,5.4.19,5.4.7,5.4.8,5.4.9",
+    "assistant_after": "3.25"
+  },
+  {
+    "orig_index": 443,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.3,2.1.1.4.18",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 444,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.2.7,5.3.12,5.3.18,5.3.4.1,5.3.44",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 445,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.1.4.3,1.3,5.3.33.2,5.3.39.1,5.3.39.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 446,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.2,5.3.9,5.4.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 447,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.9.9.6,5.3.41.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 448,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.2.2.2,4.11.1,5.4.5",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 449,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7.4.1.3,5.3.13.14,5.3.13.15",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 450,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.5",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 451,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.1.5,5.3.13.3.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 452,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4,3.16,3.18,3.19,5.1.4,5.3.18,5.3.20",
+    "assistant_after": "3.16,3.18,3.19"
+  },
+  {
+    "orig_index": 453,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.18,5.3.21",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 454,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.8.3,4.8.8.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 455,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.14,3.16,5.4.11",
+    "assistant_after": "3.14,3.16"
+  },
+  {
+    "orig_index": 456,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.4,5.3.13.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 457,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.1.3,1.3.2.1,1.4.7.1,3.11,3.9,4.10.7.1",
+    "assistant_after": "3.11,3.9"
+  },
+  {
+    "orig_index": 458,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.3,2.1.1.4.4,4.17.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 459,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.1,2.1.1.4,2.2.1,2.2.1.1,3.1,4.10.4",
+    "assistant_after": "3.1"
+  },
+  {
+    "orig_index": 460,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1,5.3.8,5.3.9",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 461,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.3,5.3.33,5.3.8,5.3.9",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 462,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.13,4.6.3.2",
+    "assistant_after": "3.13"
+  },
+  {
+    "orig_index": 463,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.3,5.3.5.1.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 464,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.7,1.3.5.9,4.10.7.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 465,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13,5.3.13.13",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 466,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.1.5,5.3.39.1,5.3.39.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 467,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.13,3.8,4.5.6,4.6.3.1,4.8.3,5.3.29.1",
+    "assistant_after": "3.13,3.8"
+  },
+  {
+    "orig_index": 468,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.42,5.4.19",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 469,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.6.2,1.6.5.2,1.6.9.2,3.10,3.9,5.3.13.3",
+    "assistant_after": "3.10,3.9"
+  },
+  {
+    "orig_index": 470,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7.2,4.7.9,5.3.13.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 471,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.2,5.3.13.14",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 472,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.7,5.3.20",
+    "assistant_after": "3.7"
+  },
+  {
+    "orig_index": 473,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.21",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 474,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.6.1,1.6.5.2,1.6.5.3,3.18,4.8.3,4.8.6.1,4.9.3",
+    "assistant_after": "3.18"
+  },
+  {
+    "orig_index": 475,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.39.1,5.3.39.2,5.3.39.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 476,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.39.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 477,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.10,1.3.5.5,3.3.3,5.2,5.3.21,5.3.24",
+    "assistant_after": "3.3.3"
+  },
+  {
+    "orig_index": 478,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.21,5.1.4",
+    "assistant_after": "3.21"
+  },
+  {
+    "orig_index": 479,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.2.11,5.3.13,5.3.13.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 480,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.2.1,5.3.27,5.4.11",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 481,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.4.9.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 482,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.7,5.3.39",
+    "assistant_after": "3.7"
+  },
+  {
+    "orig_index": 483,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.9,4.7.4.3,5.2,5.3.13.19,5.3.13.3",
+    "assistant_after": "3.9"
+  },
+  {
+    "orig_index": 484,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.2.6,5.3.18,5.3.20,5.4.9",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 485,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.18,5.1.4,5.3.32,5.3.35",
+    "assistant_after": "3.18"
+  },
+  {
+    "orig_index": 486,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7.15.1,5.2,5.4.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 487,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.4.3.4,4.4.6.1.1,5.3.12,5.3.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 488,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7.15.1.4,5.3.13.23,5.3.32.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 489,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.9.12",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 490,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.9.7.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 491,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.1.1,2.1.1.4.4,2.1.3.2.1,5.3.13.1.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 492,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.11.1,4.4.3.6",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 493,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,3.13,3.16,3.17,3.18,4.10.2,4.6.2,4.6.9.3,5.2.1.2.2,5.4.5",
+    "assistant_after": "3.10,3.13,3.16,3.17,3.18"
+  },
+  {
+    "orig_index": 494,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.2,5.3.32,5.3.33,5.3.39.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 495,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,3.17,3.19,5.3.13.1.3,5.3.13.20,5.3.13.8,5.3.32.1",
+    "assistant_after": "3.16,3.17,3.19"
+  },
+  {
+    "orig_index": 496,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2,5.3.32.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 497,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.3.1,4.5.3.1,4.9.1,4.9.11.1,4.9.3,4.9.9.4,4.9.9.5,5.3.41",
+    "assistant_after": "3.3.1"
+  },
+  {
+    "orig_index": 498,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.6.2,4.6.3.2,5.4.11",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 499,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.13",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 500,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.4,5.2.2.12",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 501,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2,5.4.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 502,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.9.1,4.9.11.1,4.9.7.1,5.3.43",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 503,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.10.8,4.6.3.2,4.8.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 504,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.4.10,2.1.1.1.1,2.1.1.4,2.2.1.1,2.2.1.2,2.2.2.2,4.10.7,5.3.42",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 505,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.3.2.1,2.2.1.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 506,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.5.5",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 507,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,3.16,3.17,3.18,3.3,4.6.2,4.8.3",
+    "assistant_after": "3.10,3.16,3.17,3.18,3.3"
+  },
+  {
+    "orig_index": 508,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.3.2.1,5.1.1.3,5.3.33,5.3.9",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 509,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.4,5.3.13.13,5.3.5.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 510,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.4.6,5.3.13.6",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 511,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.6.2,5.3.33",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 512,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.2.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 513,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.4.10.7,5.2.1.2.2,5.2.2.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 514,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.6.5.5,4.5.6",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 515,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.9,4.11,5.3.13.3",
+    "assistant_after": "3.9"
+  },
+  {
+    "orig_index": 516,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.1.3,5.3.13.3,5.4.16",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 517,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.18,3.5,5.1.3,5.3.4,5.4.19",
+    "assistant_after": "3.18,3.5"
+  },
+  {
+    "orig_index": 518,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.1.2,4.9.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 519,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,5.3.3,5.3.32,5.3.33",
+    "assistant_after": "3.16"
+  },
+  {
+    "orig_index": 520,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.9.1,4.9.8.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 521,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,3.19,5.1.4,5.2.2.12,5.3.33,5.3.33.2,5.4.14",
+    "assistant_after": "3.16,3.19"
+  },
+  {
+    "orig_index": 522,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.11,5.4.14",
+    "assistant_after": "3.11"
+  },
+  {
+    "orig_index": 523,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.32.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 524,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.4,4.13,4.5.10,4.5.2,4.6.4.1,5.1.1.5.2,5.2.1,5.3.23",
+    "assistant_after": "3.4"
+  },
+  {
+    "orig_index": 525,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.4.4,3.9,5.1.4,5.3.13.2,5.3.39.3",
+    "assistant_after": "3.9"
+  },
+  {
+    "orig_index": 526,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,4.11.2,5.3.13.2,5.3.13.3,5.3.17,5.3.5.1",
+    "assistant_after": "3.10"
+  },
+  {
+    "orig_index": 527,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.20,5.3.13.13,5.3.5.1.3",
+    "assistant_after": "3.20"
+  },
+  {
+    "orig_index": 528,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.2.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 529,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,3.20,3.5,5.3.39.4,5.4.13",
+    "assistant_after": "3.10,3.20,3.5"
+  },
+  {
+    "orig_index": 530,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.5,2.2.1.2,5.1.1.3.1,5.1.4.3,5.3.11",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 531,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,3.3.1,4.5.11,4.9,5.3.41",
+    "assistant_after": "3.16,3.3.1"
+  },
+  {
+    "orig_index": 532,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.5,5.1.1.3.1,5.3.11",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 533,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.1,1.3.1,3.16,3.3,4.8.4.1,4.9.6,4.9.7.2,5.1.4,5.2.1.4,5.3.41.2",
+    "assistant_after": "3.16,3.3"
+  },
+  {
+    "orig_index": 534,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.9.7.2,5.3.41.1,5.3.41.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 535,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.3,5.3.41.1,5.4.9",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 536,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.3,5.3.13.13,5.3.13.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 537,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.13,3.9,4.15,4.6.3.2,4.6.7",
+    "assistant_after": "3.13,3.9"
+  },
+  {
+    "orig_index": 538,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.4.4,4.7.7,5.2,5.3.13.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 539,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.2.1,1.3.4.2,3.19,3.5,4.6.3.2",
+    "assistant_after": "3.19,3.5"
+  },
+  {
+    "orig_index": 540,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.23.1,5.3.13.24,5.3.13.25,5.3.5.1.3,5.3.5.1.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 541,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.3,5.3.3,5.3.33,5.3.44",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 542,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.4.5,4.17.1.1,4.5.3.1,4.9.1,4.9.12",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 543,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.4.9.2,2.1.3.2.1,5.3.13.2,5.3.13.3,5.3.32,5.3.33",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 544,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.1,1.3.4.14,1.3.5.1,1.3.5.2,2.2.1.6",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 545,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,3.19,4.12",
+    "assistant_after": "3.10,3.19"
+  },
+  {
+    "orig_index": 546,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.5.2,5.3.21",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 547,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.3.3,3.17,3.18,3.20,5.1.1.4.2,5.2.2.8,5.3.1,5.3.13,5.3.5.1.2",
+    "assistant_after": "3.17,3.18,3.20"
+  },
+  {
+    "orig_index": 548,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.4,2.3.2,3.9,4.7.1.1,5.3.13.3",
+    "assistant_after": "3.9"
+  },
+  {
+    "orig_index": 549,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.5.1,5.3.13.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 550,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,3.17,5.3.32.1",
+    "assistant_after": "3.16,3.17"
+  },
+  {
+    "orig_index": 551,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.5,5.3.1,5.3.12",
+    "assistant_after": "3.5"
+  },
+  {
+    "orig_index": 552,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,5.2,5.3.14",
+    "assistant_after": "3.10"
+  },
+  {
+    "orig_index": 553,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.6.6,5.1.4.2,5.3.32.1,5.3.42",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 554,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.6.9.3,5.3.32.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 555,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7.4.1.6,4.7.8.2,5.3.13.14",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 556,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.3,3.6.3,3.8.1,4.5.10.1,4.5.10.3,5.1.4.3,5.3.27,5.3.29.1",
+    "assistant_after": "3.3,3.6.3,3.8.1"
+  },
+  {
+    "orig_index": 557,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 558,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.8.3,4.8.4.1,4.8.4.2,4.8.8.1,4.8.8.2.1,4.8.8.2.2,4.8.8.3,4.8.8.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 559,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.2.2,5.3.21,5.3.23",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 560,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.8.3,4.8.4.1,5.2.1.2.2,5.4.9",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 561,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.21,3.5,3.9,5.4.11",
+    "assistant_after": "3.21,3.5,3.9"
+  },
+  {
+    "orig_index": 562,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,3.17,3.18,3.19,5.1.4,5.3.39.2,5.3.39.3",
+    "assistant_after": "3.10,3.17,3.18,3.19"
+  },
+  {
+    "orig_index": 563,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.6.7,3.23,5.2,5.3.13.13",
+    "assistant_after": "3.23"
+  },
+  {
+    "orig_index": 564,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.4.10",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 565,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.6.2,3.10,3.22,4.7.2,5.3.13.1.2,5.3.13.18,5.3.13.3,5.3.14",
+    "assistant_after": "3.10,3.22"
+  },
+  {
+    "orig_index": 566,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.3.8,3.13,3.20,4.10.1,4.8.3,4.8.4.1,5.3.13",
+    "assistant_after": "3.13,3.20"
+  },
+  {
+    "orig_index": 567,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.5.8,4.7.8,5.4.14,5.4.16",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 568,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.13,5.3.13.13,5.3.5.1.3",
+    "assistant_after": "3.13"
+  },
+  {
+    "orig_index": 569,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 570,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.11.2,4.4.6.1.1.2,4.4.6.1.1.3,4.4.6.1.2,5.3.12,5.3.2,5.3.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 571,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.10.8,5.2.1.2.2,5.4.6",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 572,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7.4.3,4.7.7,5.3.13,5.3.13.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 573,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.12,3.5,4.5.11,5.2.1.1",
+    "assistant_after": "3.12,3.5"
+  },
+  {
+    "orig_index": 574,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4,5.1.1.2,5.1.1.4,5.1.1.5,5.3.1,5.3.21,5.3.31",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 575,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.1.1,3.12,3.22,5.1.1.4.3,5.3.13.19,5.3.13.20,5.3.13.27,5.3.5.1.1",
+    "assistant_after": "3.12,3.22"
+  },
+  {
+    "orig_index": 576,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.18",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 577,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4,4.11.1,5.3.18,5.3.20,5.3.26",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 578,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.3,4.1.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 579,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.4.5.5,5.1.4.2,5.3.29.1,5.3.41.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 580,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,3.12,3.9",
+    "assistant_after": "3.10,3.12,3.9"
+  },
+  {
+    "orig_index": 581,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.4,4.5.3.1,4.7.4.1.3,5.3.13.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 582,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.6.9,4.6.9.1,5.1.4,5.2.1.2,5.4.3,5.4.4,5.4.9",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 583,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.1,3.16,5.3.5.1",
+    "assistant_after": "3.16"
+  },
+  {
+    "orig_index": 584,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.1.4.2,1.3.5.15,1.6.1,4.5.2,4.7.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 585,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.25.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 586,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7.4.3,5.3.13.1.3,5.3.13.15",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 587,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.4.9.2,5.3.13.2,5.3.13.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 588,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.3,5.3.13.3.1,5.3.2,5.3.4,5.3.5.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 589,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.3.2,5.3.5,5.3.5.1.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 590,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.21,5.3.28",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 591,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,5.1.1.5.1,5.3.13.3",
+    "assistant_after": "3.10"
+  },
+  {
+    "orig_index": 592,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.2.11",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 593,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.4.3.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 594,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.4.5,1.4.3,1.4.9.3.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 595,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.2.2,3.10",
+    "assistant_after": "3.10"
+  },
+  {
+    "orig_index": 596,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.4.13,1.3.5.15,4.10.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 597,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.18,4.5.6,5.4.19,5.5.1",
+    "assistant_after": "3.18"
+  },
+  {
+    "orig_index": 598,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13,5.3.13.17,5.3.13.23.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 599,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.11.1,5.2.2.3,5.4.14",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 600,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.1,2.1.1.1.1,2.1.3.1,2.3.7,4.7.12,5.3.13.1.2,5.3.13.1.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 601,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,3.22,4.5.4,4.5.4.4",
+    "assistant_after": "3.16,3.22"
+  },
+  {
+    "orig_index": 602,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.2.1,1.3.4.5,1.4.3,1.4.4,4.9.7.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 603,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.3.3,4.9.8,5.3.21,5.3.41.1,5.3.41.2,5.4.6",
+    "assistant_after": "3.3.3"
+  },
+  {
+    "orig_index": 604,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.2.1,5.4.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 605,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.5.2,2.1.1.4.8,4.7.7,5.3.13.18",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 606,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.4.5,4.9.9.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 607,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.5.6,4.6.9,5.1.4,5.3.25.1,5.3.36.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 608,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.5.11,4.5.4,4.5.4.1,5.2,5.4.9",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 609,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2,5.2.1.2,5.3.32,5.3.39,5.4.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 610,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.1.4,1.2,1.3.1.1,1.3.5.1,3.4,4.4.3.5,4.5.2,4.5.2.1,4.6.2",
+    "assistant_after": "3.4"
+  },
+  {
+    "orig_index": 611,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.4.9.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 612,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.4.3,4.9.7.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 613,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.12,4.8.6.3,5.3.13.10",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 614,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.1.3,5.3.3,5.3.5.1.1,5.4.19",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 615,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.3,5.1.4,5.2.1.2,5.2.2.4,5.4.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 616,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.2.1.6.5,4.7.16.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 617,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.2,2.1.1.3,2.2.1.6.5,4.17.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 618,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.21,5.3.24",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 619,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,5.1.4,5.3.13.22,5.3.13.23.1",
+    "assistant_after": "3.16"
+  },
+  {
+    "orig_index": 620,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.4.5,5.2.1.4,5.3.41.1,5.3.6",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 621,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.12,3.14,3.16,3.17,5.3.44,5.3.5",
+    "assistant_after": "3.12,3.14,3.16,3.17"
+  },
+  {
+    "orig_index": 622,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.1.3,5.3.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 623,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.8,4.7.1,4.7.4.3,5.3.13.15,5.3.13.19",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 624,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13,5.3.13.26,5.3.13.27",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 625,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.3.2.1,3.20,4.11.1,5.2.2.6,5.3.18,5.3.26",
+    "assistant_after": "3.20"
+  },
+  {
+    "orig_index": 626,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.10,5.3.13.22",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 627,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.1.4.2,1.3,1.6,2.2.2.1.1,2.3.2,4.7.16,5.1.1.4.3,5.3.17",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 628,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.12,3.13,3.16,5.2.1.1,5.3.39",
+    "assistant_after": "3.12,3.13,3.16"
+  },
+  {
+    "orig_index": 629,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.2.5,1.3.5.14,2.1.1.1.1,2.1.1.4,2.1.2.2,2.2.1,5.4.10",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 630,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.4.10.7,5.3.33",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 631,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.13,5.3.38.4",
+    "assistant_after": "3.13"
+  },
+  {
+    "orig_index": 632,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.6.2,4.6.4.4,4.6.9.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 633,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.10",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 634,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,5.2.1.2.2",
+    "assistant_after": "3.16"
+  },
+  {
+    "orig_index": 635,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.1,1.3.2.1,1.3.4.2,1.3.5.10,3.10,3.18,3.4,4.4.3.1,4.6.2",
+    "assistant_after": "3.10,3.18,3.4"
+  },
+  {
+    "orig_index": 636,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.3.6,2.3.7,4.11.1,4.7.11,4.7.4.3.6,5.1.1.4.4,5.2.1.2.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 637,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.17.2,5.3.17",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 638,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.4,4.7.15,5.3.21",
+    "assistant_after": "3.4"
+  },
+  {
+    "orig_index": 639,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.17.2,5.3.13.1.2,5.3.13.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 640,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.15,5.2,5.4.14",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 641,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.8.1,4.8.4,4.8.8.1,4.8.8.2.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 642,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,5.1.1.4.3,5.3.5.1",
+    "assistant_after": "3.16"
+  },
+  {
+    "orig_index": 643,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.9,5.3.13,5.3.39.3",
+    "assistant_after": "3.9"
+  },
+  {
+    "orig_index": 644,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.5.8,4.7.4.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 645,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.2.2.1,2.2.2.2,3.13,4.6.3.2",
+    "assistant_after": "3.13"
+  },
+  {
+    "orig_index": 646,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.8,3.12,3.17,5.1.4,5.3.19,5.3.21,5.3.39.3,5.4.22",
+    "assistant_after": "3.12,3.17"
+  },
+  {
+    "orig_index": 647,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,3.17,3.21,3.22,4.10.2",
+    "assistant_after": "3.16,3.17,3.21,3.22"
+  },
+  {
+    "orig_index": 648,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.5,5.2.2,5.3.39.4",
+    "assistant_after": "3.5"
+  },
+  {
+    "orig_index": 649,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.3.1,4.5.3.1,4.9.1,4.9.5,5.1.4,5.3.32.1,5.3.41.1,5.3.41.2",
+    "assistant_after": "3.3.1"
+  },
+  {
+    "orig_index": 650,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.1.2,5.3.5.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 651,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.18,5.3.20",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 652,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.3,5",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 653,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.1.3,5.3.13.17,5.3.13.23.1,5.3.3,5.3.4.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 654,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.21,5.1.1,5.2.2.1",
+    "assistant_after": "3.21"
+  },
+  {
+    "orig_index": 655,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.17,5.1.1.4.1,5.3.24,5.3.32",
+    "assistant_after": "3.17"
+  },
+  {
+    "orig_index": 656,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.21",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 657,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.25,5.3.13.8",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 658,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7.4.1.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 659,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.11,5.4.14",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 660,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4,2.2.1.1,3.20,3.4,4.14,5.1.3",
+    "assistant_after": "3.20,3.4"
+  },
+  {
+    "orig_index": 661,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.1,2.1.3.1,2.1.3.2.1,2.2.1.4,2.2.2.1.1,5.3.13.1.5,5.3.13.13,5.3.13.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 662,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.3.6,3.16,5.3.39,5.3.39.3",
+    "assistant_after": "3.16"
+  },
+  {
+    "orig_index": 663,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.6,3.4,4.4.3,4.4.3.1,4.4.3.3",
+    "assistant_after": "3.4"
+  },
+  {
+    "orig_index": 664,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.1.4.3,1.6.2,3.16,3.19,3.4,4.6.6,4.7.9,5.1.4,5.3.13.17,5.3.42",
+    "assistant_after": "3.16,3.19,3.4"
+  },
+  {
+    "orig_index": 665,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.4.9.1,1.4.9.2,1.4.9.4,4.9.15,4.9.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 666,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.2.4,1.3.4.1,1.3.4.5,4.9.1,4.9.7.2,5.2.1.4,5.3.41.1,5.3.41.2,5.3.41.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 667,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.14,5.3.13",
+    "assistant_after": "3.14"
+  },
+  {
+    "orig_index": 668,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.1.4.2,1.2.2.5,1.3.4.10,4.17.1,4.4.3.2,4.4.3.5,4.4.6.1.2,4.6.10.2,5.4.11",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 669,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.4.1,1.3.4.9,4.9.2,4.9.3,4.9.5,5.2.1.4,5.2.2.1,5.3.41.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 670,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.2.2.2,5.3.5.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 671,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.1.4.4,1.3.4.1,1.6.3,1.6.7,4.7.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 672,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.6,1.6.6,2.1.1.4.4,2.1.1.4.9,3.10,3.16,3.17,3.18,3.19,3.21,3.4,4.5.2.3,5.1.4,5.2.1.3,5.3.39",
+    "assistant_after": "3.10,3.16,3.17,3.18,3.19,3.21,3.4"
+  },
+  {
+    "orig_index": 673,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.23.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 674,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.2,5.3.15",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 675,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.4.11.6",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 676,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.7.8,5.3.13.13,5.3.5.1.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 677,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,3.15,5.3.42",
+    "assistant_after": "3.10,3.15"
+  },
+  {
+    "orig_index": 678,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.2,5.3.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 679,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.4.1,4.11.2,5.3.5.1",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 680,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.1.4.11,2.1.3.2.3,5.4.3,5.4.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 681,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.12,3.17,5.3,5.3.18,5.3.21",
+    "assistant_after": "3.17"
+  },
+  {
+    "orig_index": 682,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,3.25,5.4.4,5.4.5,5.4.6",
+    "assistant_after": "3.16,3.25"
+  },
+  {
+    "orig_index": 683,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.17,5.3.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 684,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.10.6,4.6.9.4,4.7.10,5.3.13.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 685,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.5.1.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 686,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.3.2.1,3.3,4.5.2,5.3.21,5.3.23,5.3.24",
+    "assistant_after": "3.3"
+  },
+  {
+    "orig_index": 687,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.1,2.1.1.3,3.26",
+    "assistant_after": "3.26"
+  },
+  {
+    "orig_index": 688,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.1.4,5.3.39.3,5.4.4",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 689,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.10,5.3.13.7",
+    "assistant_after": "3.10"
+  },
+  {
+    "orig_index": 690,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.5.1,1.3.5.2.2,2.1.1.3,3.21,5.2,5.4.6",
+    "assistant_after": "3.21"
+  },
+  {
+    "orig_index": 691,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.11,5.3.5",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 692,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "2.1.3.2.1,4.10.7,5.3.13.17,5.3.42",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 693,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.4.2,1.3.4.4,5.3.13.1.1,5.3.13.6",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 694,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.2.1,5.1.1,5.2.2.1,5.2.2.13,5.2.2.3,5.2.2.5",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 695,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "1.3.1.1,2.2",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 696,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.6.5.5,3.22,5.3.13.24,5.3.13.25,5.3.13.3,5.3.13.8,5.3.3",
+    "assistant_after": "3.22"
+  },
+  {
+    "orig_index": 697,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "1.2.1.10,3.26",
+    "assistant_after": "3.26"
+  },
+  {
+    "orig_index": 698,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.18,3.25,4.10.2,4.10.6,5.3.39.3",
+    "assistant_after": "3.18,3.25"
+  },
+  {
+    "orig_index": 699,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.17,4.5.2,5.3.10,5.3.6",
+    "assistant_after": "3.17"
+  },
+  {
+    "orig_index": 700,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.16,3.17,5.3.21,5.3.23,5.3.32,5.3.44",
+    "assistant_after": "3.16,3.17"
+  },
+  {
+    "orig_index": 701,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "4.5.11,4.8.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 702,
+    "action": "removed",
+    "mode": "only_ch3",
+    "assistant_before": "5.3.13.2,5.3.13.3",
+    "assistant_after": ""
+  },
+  {
+    "orig_index": 703,
+    "action": "kept",
+    "mode": "only_ch3",
+    "assistant_before": "3.4,4.7.4.1.6,4.7.8,5.2.1.2.2,5.3.1,5.3.13.14,5.4.17",
+    "assistant_after": "3.4"
+  }
+]

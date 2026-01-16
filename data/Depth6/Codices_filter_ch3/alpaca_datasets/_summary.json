@@ -1,0 +1,56 @@
+[
+  {
+    "input": "/home/jovyan/HdLM-test/data/Depth6/Codices_clean/alpaca_datasets/codices_train_depth6_multilabel_codes.json",
+    "output": "/home/jovyan/HdLM-test/data/Depth6/Codices_filter_ch3/alpaca_datasets/codices_train_depth6_no_ch3.json",
+    "log": "/home/jovyan/HdLM-test/data/Depth6/Codices_filter_ch3/alpaca_datasets/codices_train_depth6_no_ch3_index_log.json",
+    "mode": "remove_ch3",
+    "total_in": 5638,
+    "total_out": 5599,
+    "removed": 39
+  },
+  {
+    "input": "/home/jovyan/HdLM-test/data/Depth6/Codices_clean/alpaca_datasets/codices_train_depth6_multilabel_codes.json",
+    "output": "/home/jovyan/HdLM-test/data/Depth6/Codices_filter_ch3/alpaca_datasets/codices_train_depth6_only_ch3.json",
+    "log": "/home/jovyan/HdLM-test/data/Depth6/Codices_filter_ch3/alpaca_datasets/codices_train_depth6_only_ch3_index_log.json",
+    "mode": "only_ch3",
+    "total_in": 5638,
+    "total_out": 2352,
+    "removed": 3286
+  },
+  {
+    "input": "/home/jovyan/HdLM-test/data/Depth6/Codices_clean/alpaca_datasets/codices_val_depth6_multilabel_codes.json",
+    "output": "/home/jovyan/HdLM-test/data/Depth6/Codices_filter_ch3/alpaca_datasets/codices_val_depth6_no_ch3.json",
+    "log": "/home/jovyan/HdLM-test/data/Depth6/Codices_filter_ch3/alpaca_datasets/codices_val_depth6_no_ch3_index_log.json",
+    "mode": "remove_ch3",
+    "total_in": 704,
+    "total_out": 699,
+    "removed": 5
+  },
+  {
+    "input": "/home/jovyan/HdLM-test/data/Depth6/Codices_clean/alpaca_datasets/codices_val_depth6_multilabel_codes.json",
+    "output": "/home/jovyan/HdLM-test/data/Depth6/Codices_filter_ch3/alpaca_datasets/codices_val_depth6_only_ch3.json",
+    "log": "/home/jovyan/HdLM-test/data/Depth6/Codices_filter_ch3/alpaca_datasets/codices_val_depth6_only_ch3_index_log.json",
+    "mode": "only_ch3",
+    "total_in": 704,
+    "total_out": 283,
+    "removed": 421
+  },
+  {
+    "input": "/home/jovyan/HdLM-test/data/Depth6/Codices_clean/alpaca_datasets/codices_test_depth6_multilabel_codes.json",
+    "output": "/home/jovyan/HdLM-test/data/Depth6/Codices_filter_ch3/alpaca_datasets/codices_test_depth6_no_ch3.json",
+    "log": "/home/jovyan/HdLM-test/data/Depth6/Codices_filter_ch3/alpaca_datasets/codices_test_depth6_no_ch3_index_log.json",
+    "mode": "remove_ch3",
+    "total_in": 706,
+    "total_out": 700,
+    "removed": 6
+  },
+  {
+    "input": "/home/jovyan/HdLM-test/data/Depth6/Codices_clean/alpaca_datasets/codices_test_depth6_multilabel_codes.json",
+    "output": "/home/jovyan/HdLM-test/data/Depth6/Codices_filter_ch3/alpaca_datasets/codices_test_depth6_only_ch3.json",
+    "log": "/home/jovyan/HdLM-test/data/Depth6/Codices_filter_ch3/alpaca_datasets/codices_test_depth6_only_ch3_index_log.json",
+    "mode": "only_ch3",
+    "total_in": 706,
+    "total_out": 299,
+    "removed": 407
+  }
+]
